@@ -131,7 +131,7 @@ TROPHY_RESOURCE = {"name": TROPHY, "resourceType": "Strategic",
                                            "Deathwing. Earned by the civilization whose unit lands the killing blow. "
                                            "Collect %d to win a Raid victory." % RAID_TARGET)}
 
-# unit-trigger rewards apply to every unit through GlobalUniques "unitUniques" (Unciv ignores unit triggers in the plain "uniques")
+# unit-trigger rewards reach every unit through the free Wayfarer promotion (Unciv ignores unit triggers in GlobalUniques "uniques")
 KILL_REWARDS = [
     "Instantly gain [1] [%s] <upon defeating a [%s] unit> <hidden from users>" % (TROPHY, BOSS_TAG),
     "Gain [150] [Gold] <upon defeating a [%s] unit> <hidden from users>" % BOSS_TAG,
@@ -550,10 +550,33 @@ def write_icons(images_dir):
     return n
 
 
+WAYFARER = "Wayfarer"
+
+
 def add_unit_uniques(files, uniques):
-    """Uniques every unit has: GlobalUniques.unitUniques, parsed once into each unit's rules (verified in 5.0.3)."""
+    """Uniques every unit has. Nov 2026: they ride on one free promotion, parsed once and shared by every
+    unit. Copies on each unit (or in GlobalUniques.unitUniques, which Unciv parses again per unit) cost
+    about 20 MB on a phone with a 512 MB limit. finish_wayfarer() hands the promotion out."""
+    pr = next((p for p in files["UnitPromotions"] if p["name"] == WAYFARER), None)
+    if pr is None:
+        pr = {"name": WAYFARER, "unitTypes": [], "uniques": [],
+              "civilopediaText": [{"text": "Every unit carries this. It lets the unit uncover the lore of the great landmarks "
+                                           "it finds, and earn a Raid Trophy, gold and the Raid Veteran promotion for slaying "
+                                           "a raid boss."}]}
+        files["UnitPromotions"].append(pr)
+    pr["uniques"] += [q for q in uniques if q not in pr["uniques"]]
+
+
+def finish_wayfarer(files):
+    """Give every unit the Wayfarer promotion from the start, and units in older saves at their next turn."""
+    if not any(p["name"] == WAYFARER for p in files["UnitPromotions"]):
+        return
+    for u in files["Units"]:
+        u["promotions"] = sorted(set(u.get("promotions", [])) | {WAYFARER})
     g = files["GlobalUniques"]
-    g["unitUniques"] = g.get("unitUniques", []) + [q for q in uniques if q not in g.get("unitUniques", [])]
+    q = "[All] units gain the [%s] promotion <upon turn start> <hidden from users>" % WAYFARER
+    if q not in g.get("uniques", []):
+        g["uniques"] = g.get("uniques", []) + [q]
 
 
 # ====================================================================== apply
@@ -564,7 +587,7 @@ def apply(files, majors):
     files["Units"] += boss_units()
     files["TileResources"].append(dict(TROPHY_RESOURCE))
     files["UnitPromotions"].append(dict(RAID_VETERAN))
-    # Nov 2026: one shared copy in GlobalUniques.unitUniques instead of a copy on all 590 units (phone memory)
+    # Nov 2026: one shared copy on the Wayfarer promotion instead of a copy on all 590 units (phone memory)
     add_unit_uniques(files, [q.replace(" <hidden from users>", " <for [non-[%s]] units> <hidden from users>" % BOSS_TAG) for q in KILL_REWARDS])
     files["VictoryTypes"] += copy.deepcopy(VICTORIES)
     raid_events, raid_triggers = boss_events()

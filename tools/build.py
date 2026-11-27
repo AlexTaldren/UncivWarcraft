@@ -534,6 +534,8 @@ for _col in files["Techs"]:
     if _col.get("columnNumber") in LATE_TECH and "techCost" in _col:
         _col["techCost"] = int(round(_col["techCost"] * LATE_TECH[_col["columnNumber"]], -1))
 print("late-game pacing: Titan vessel parts", SS_COST, "| project", PROJECT_COST, "| late tech costs", LATE_TECH)
+import wc_depth as _wcd   # Nov 2026: the shared unit rules ride on one free promotion (phone memory)
+_wcd.finish_wayfarer(files)
 import re as _re
 for _u in files["Units"]:   # faction lock-outs are rules, not reading matter: keep them out of unit descriptions
     if _u.get("uniques"):

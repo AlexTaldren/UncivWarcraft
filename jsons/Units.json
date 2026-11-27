@@ -13,6 +13,9 @@
       {
         "text": "Ready to work! Peasants build farms, mines and roads, and gather the realm's resources."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -31,6 +34,9 @@
       {
         "text": "Families who set out to found a new town on the frontier."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -49,6 +55,9 @@
       {
         "text": "Small boats that bring in fish, crabs and pearls."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -89,6 +98,9 @@
       {
         "text": "A great bard, painter or sculptor whose work inspires a whole people."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -128,6 +140,9 @@
       {
         "text": "A great scholar or mage whose discoveries change the world."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -168,6 +183,9 @@
       {
         "text": "A trade prince or master merchant with a fortune to invest."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -208,6 +226,9 @@
       {
         "text": "A master builder or tinker who can raise wonders in record time."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -256,6 +277,9 @@
       {
         "text": "A prophet of the Light, the spirits or Elune, who can found a faith."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -297,6 +321,9 @@
       {
         "text": "A hero who leads armies to victory and inspires the soldiers around them."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -338,6 +365,9 @@
       {
         "text": "A legendary sea captain who leads fleets to victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -358,6 +388,9 @@
       {
         "text": "Priests and shamans who spread the faith to distant cities."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -377,6 +410,9 @@
       {
         "text": "Zealots who root out other faiths."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -399,6 +435,9 @@
       {
         "text": "A part of the Titan vessel: the arcane thrusters that lift it skyward."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -421,6 +460,9 @@
       {
         "text": "A part of the Titan vessel: the crystal that charts its course among the stars."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -443,6 +485,9 @@
       {
         "text": "A part of the Titan vessel: the engine of titan design that drives it."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -465,6 +510,9 @@
       {
         "text": "A part of the Titan vessel: vaults that keep its crew in stasis on the long voyage."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -488,6 +536,9 @@
       {
         "text": "Priests of the Holy Light carry the faith to distant lands and tend the wounded wherever they go: adjacent units heal 15 HP more each turn they heal."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -509,6 +560,9 @@
       {
         "text": "The archmagi of Dalaran and the Kirin Tor: the greatest arcane minds the human kingdoms have produced."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -531,7 +585,10 @@
       }
     ],
     "replaces": "Peasant",
-    "uniqueTo": "Goblins"
+    "uniqueTo": "Goblins",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Acolyte",
@@ -552,7 +609,10 @@
       }
     ],
     "replaces": "Peasant",
-    "uniqueTo": "Scourge"
+    "uniqueTo": "Scourge",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Felguard",
@@ -570,6 +630,9 @@
       {
         "text": "The elite shock troops of the Burning Legion: towering demons of the Eredar worlds, bound to Sargeras and armed with brutal axes. They appear only when the Legion tears a rift into Azeroth."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -588,6 +651,9 @@
       {
         "text": "A meteor of fel-scorched rock hurled from the Twisting Nether. Where it lands it rises as a hulking golem of stone and green fire that smashes everything nearby."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -610,7 +676,10 @@
       }
     ],
     "replaces": "Peasant",
-    "uniqueTo": "Night Elves"
+    "uniqueTo": "Night Elves",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Uther the Lightbringer",
@@ -659,6 +728,9 @@
       {
         "text": "Spell: Divine Shield. An unbreakable bubble of holy light: +100% Strength when defending for 1 turn. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -708,6 +780,9 @@
       {
         "text": "Spell: Hellscream's Fury. Shamanic fury: +30% Strength when attacking and +1 Movement for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -758,6 +833,9 @@
       {
         "text": "Spell: Tranquility. A rain of nature's magic: adjacent units heal 25 HP more for 2 turns. Costs 25 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -808,6 +886,9 @@
       {
         "text": "Spell: Thunder Clap. The ground shakes: adjacent enemies fight at -20% Strength for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -858,6 +939,9 @@
       {
         "text": "Spell: Overclock. Every gear at full spin: +2 Movement and +20% Strength when attacking for 1 turn. Costs 15 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -908,6 +992,9 @@
       {
         "text": "Spell: War Stomp. A tauren stomp that knocks foes off their feet: adjacent enemies fight at -30% Strength for 1 turn. Costs 15 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -958,6 +1045,9 @@
       {
         "text": "Spell: Voodoo Hex. Hexed foes stumble: adjacent enemies fight at -20% Strength for 2 turns. Costs 15 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1008,6 +1098,9 @@
       {
         "text": "Spell: Phoenix Fire. A phoenix wreathes the prince in fire: adjacent enemies -25% Strength, +20% when attacking, for 2 turns. Costs 25 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1058,6 +1151,9 @@
       {
         "text": "Spell: Windrunner Volley. Arrow after arrow: +40% Strength when attacking for 1 turn. Costs 15 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1109,6 +1205,9 @@
       {
         "text": "Spell: Storm, Earth and Fire. Chen splits into elemental spirits: two Brewmasters join him. Costs 35 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1159,6 +1258,9 @@
       {
         "text": "Spell: Black Arrow. Blighted arrows: +25% Strength when attacking, adjacent enemies -10%, for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1210,6 +1312,9 @@
       {
         "text": "Spell: Holy Light. Heals the hero for 50 HP. Costs 15 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1261,6 +1366,9 @@
       {
         "text": "Spell: Call the Sappers. Two Goblin Sappers answer the call, for a fee. Costs 30 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1311,6 +1419,9 @@
       {
         "text": "Spell: Pounce. A worgen's leap: +2 Movement and +15% Strength when attacking for 1 turn. Costs 10 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1362,6 +1473,9 @@
       {
         "text": "Spell: Call the Fireguard. A Fireguard of the Shadowforge marches to the emperor's side. Costs 25 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1413,6 +1527,9 @@
       {
         "text": "Spell: Rally the Admiralty. Heals the admiral for 30 HP; adjacent units heal 20 HP more for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1464,6 +1581,9 @@
       {
         "text": "Spell: Pact of Bwonsamdi. The loa of death lends the king his strength: heals 60 HP, no wound penalty for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1515,6 +1635,9 @@
       {
         "text": "Spell: Tidal Wave. A wall of water crashes over the foe: adjacent enemies -20% Strength and +15% when attacking, for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1565,6 +1688,9 @@
       {
         "text": "Spell: Time Stop. Elisande freezes the moment: adjacent enemies fight at -30% Strength, and she gains +1 Movement, for 1 turn. Costs 25 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1615,6 +1741,9 @@
       {
         "text": "Spell: Spirit of the Mountain. The spirits of Highmountain answer: +20% Strength and adjacent units heal 15 HP more, for 2 turns. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1666,6 +1795,9 @@
       {
         "text": "Spell: Raise Dead. The lich calls two Ghouls from the grave. Costs 20 Mana."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1691,6 +1823,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1716,6 +1851,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1741,6 +1879,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1768,7 +1909,10 @@
       }
     ],
     "rangedStrength": 70,
-    "range": 2
+    "range": 2,
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sapphiron",
@@ -1794,6 +1938,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1820,6 +1967,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1847,7 +1997,10 @@
       }
     ],
     "rangedStrength": 95,
-    "range": 2
+    "range": 2,
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kil'jaeden the Deceiver",
@@ -1872,6 +2025,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1898,6 +2054,9 @@
       {
         "text": "A raid boss. Raid bosses appear only through raid events, cannot attack cities and heal quickly. Whoever slays one earns a Raid Trophy; collecting 14 wins a Raid victory."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -1925,7 +2084,10 @@
       }
     ],
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Footman"
+    "upgradesTo": "Footman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Footman",
@@ -1947,7 +2109,8 @@
     ],
     "uniques": [],
     "promotions": [
-      "Defend I"
+      "Defend I",
+      "Wayfarer"
     ],
     "obsoleteTech": "Mithril Forged Swords",
     "upgradesTo": "Champion"
@@ -1976,6 +2139,9 @@
       {
         "text": "Upgrades from Footman."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2004,7 +2170,10 @@
       }
     ],
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Man-at-Arms"
+    "upgradesTo": "Man-at-Arms",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Man-at-Arms",
@@ -2026,7 +2195,10 @@
       }
     ],
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Royal Guard"
+    "upgradesTo": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Royal Guard",
@@ -2044,7 +2216,10 @@
         "text": "Upgrades from Man-at-Arms."
       }
     ],
-    "uniques": []
+    "uniques": [],
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Scout",
@@ -2063,7 +2238,8 @@
       "Can upgrade to [Wolf Scout] <for [Orcs] Civilizations>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -2093,7 +2269,8 @@
       "Unavailable <for [Blood Elves] Civilizations> <hidden from users>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -2122,7 +2299,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -2172,7 +2350,10 @@
       "Can upgrade to [Moon Archer] <for [Night Elves] Civilizations>"
     ],
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Crossbowman"
+    "upgradesTo": "Crossbowman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Crossbowman",
@@ -2202,7 +2383,10 @@
       "Unavailable <for [Zandalari Trolls] Civilizations> <hidden from users>"
     ],
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Rifleman"
+    "upgradesTo": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rifleman",
@@ -2226,6 +2410,9 @@
       {
         "text": "Upgrades from Crossbowman."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2262,7 +2449,10 @@
       }
     ],
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Mage"
+    "upgradesTo": "Mage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mage",
@@ -2296,7 +2486,10 @@
       }
     ],
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Kirin Tor Magus"
+    "upgradesTo": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kirin Tor Magus",
@@ -2327,6 +2520,9 @@
       {
         "text": "Upgrades from Mage."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2363,7 +2559,10 @@
       }
     ],
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Knight"
+    "upgradesTo": "Knight",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Knight",
@@ -2389,7 +2588,10 @@
       }
     ],
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Paladin"
+    "upgradesTo": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Paladin",
@@ -2431,7 +2633,8 @@
       }
     ],
     "promotions": [
-      "Medic"
+      "Medic",
+      "Wayfarer"
     ]
   },
   {
@@ -2461,7 +2664,10 @@
       "Unavailable <for [Scourge] Civilizations> <hidden from users>"
     ],
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Siege Engine"
+    "upgradesTo": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Siege Engine",
@@ -2479,7 +2685,10 @@
         "text": "Upgrades from Steam Armor or Steam Tank."
       }
     ],
-    "uniques": []
+    "uniques": [],
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Catapult",
@@ -2526,7 +2735,10 @@
       }
     ],
     "obsoleteTech": "Siege Engineering",
-    "upgradesTo": "Ballista"
+    "upgradesTo": "Ballista",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ballista",
@@ -2561,7 +2773,10 @@
       }
     ],
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Cannon"
+    "upgradesTo": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cannon",
@@ -2592,6 +2807,9 @@
       {
         "text": "Upgrades from Ballista."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2625,7 +2843,10 @@
       }
     ],
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "Frigate"
+    "upgradesTo": "Frigate",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Frigate",
@@ -2656,7 +2877,10 @@
       }
     ],
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Battleship"
+    "upgradesTo": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Battleship",
@@ -2688,6 +2912,9 @@
       "Unavailable <for [Nightborne] Civilizations> <hidden from users>",
       "Unavailable <for [Forsaken] Civilizations> <hidden from users>",
       "Unavailable <for [Naga] Civilizations> <hidden from users>"
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2720,7 +2947,10 @@
       }
     ],
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Gunship"
+    "upgradesTo": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gunship",
@@ -2748,6 +2978,9 @@
       {
         "text": "Upgrades from Gyrocopter."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2783,7 +3016,10 @@
       }
     ],
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Priest of the Light"
+    "upgradesTo": "Priest of the Light",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Priest of the Light",
@@ -2814,7 +3050,10 @@
       }
     ],
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "High Priest"
+    "upgradesTo": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "High Priest",
@@ -2843,6 +3082,9 @@
       {
         "text": "Upgrades from Priest of the Light."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -2886,7 +3128,10 @@
         "text": "Upgrades to Axeman or Grunt."
       }
     ],
-    "obsoleteTech": "Iron Forged Swords"
+    "obsoleteTech": "Iron Forged Swords",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Axeman",
@@ -2916,7 +3161,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Mountain King's Guard"
+    "upgradesTo": "Mountain King's Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mountain King's Guard",
@@ -2943,7 +3191,10 @@
       }
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shieldbearer",
@@ -2987,7 +3238,10 @@
         "text": "Upgrades to Ironforge Guard or Peacekeeper."
       }
     ],
-    "obsoleteTech": "Arathi Law"
+    "obsoleteTech": "Arathi Law",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ironforge Guard",
@@ -3016,7 +3270,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Thane's Guard"
+    "upgradesTo": "Thane's Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thane's Guard",
@@ -3045,7 +3302,10 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Prospector",
@@ -3060,7 +3320,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -3092,7 +3353,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "wc_gyro_guns",
     "civilopediaText": [
@@ -3121,7 +3383,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -3180,7 +3443,10 @@
       "Can upgrade to [Ironforge Rifleman] <for [Dwarves] Civilizations>",
       "Can upgrade to [Dark Iron Rifleman] <for [Dark Iron Dwarves] Civilizations>"
     ],
-    "obsoleteTech": "Scholarship"
+    "obsoleteTech": "Scholarship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ironforge Rifleman",
@@ -3209,7 +3475,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Sharpshooter"
+    "upgradesTo": "Sharpshooter",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sharpshooter",
@@ -3252,6 +3521,9 @@
       {
         "text": "Upgrades from Admiralty Gunner or Ironforge Rifleman."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -3282,7 +3554,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Rune Priest"
+    "upgradesTo": "Rune Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rune Priest",
@@ -3316,7 +3591,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Stormcaller"
+    "upgradesTo": "Stormcaller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Stormcaller",
@@ -3348,7 +3626,10 @@
       }
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ram Rider",
@@ -3379,7 +3660,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Ram Lancer"
+    "upgradesTo": "Ram Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ram Lancer",
@@ -3411,7 +3695,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Paladin"
+    "upgradesTo": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Steam Armor",
@@ -3436,7 +3723,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Siege Engine"
+    "upgradesTo": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mortar Team",
@@ -3465,7 +3755,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Flame Cannon"
+    "upgradesTo": "Flame Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Flame Cannon",
@@ -3495,7 +3788,10 @@
       }
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gryphon Rider",
@@ -3524,7 +3820,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Stormhammer Rider"
+    "upgradesTo": "Stormhammer Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Stormhammer Rider",
@@ -3554,7 +3853,10 @@
       }
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hearthkeeper",
@@ -3587,7 +3889,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Dwarven Priest"
+    "upgradesTo": "Dwarven Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dwarven Priest",
@@ -3620,7 +3925,10 @@
     "uniqueTo": "Dwarves",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "High Priest of the Mountain"
+    "upgradesTo": "High Priest of the Mountain",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "High Priest of the Mountain",
@@ -3651,7 +3959,10 @@
       }
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Slaver",
@@ -3679,7 +3990,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Dark Iron Warrior"
+    "upgradesTo": "Dark Iron Warrior",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dark Iron Warrior",
@@ -3709,7 +4023,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Anvilrage Reaver"
+    "upgradesTo": "Anvilrage Reaver",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Anvilrage Reaver",
@@ -3736,7 +4053,10 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sentry",
@@ -3765,7 +4085,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Fireguard"
+    "upgradesTo": "Fireguard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Fireguard",
@@ -3793,7 +4116,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Anvilrage Guardsman"
+    "upgradesTo": "Anvilrage Guardsman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Anvilrage Guardsman",
@@ -3819,7 +4145,10 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tunneler",
@@ -3834,7 +4163,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -3866,7 +4196,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -3898,7 +4229,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -3944,7 +4276,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Blackrock Marksman"
+    "upgradesTo": "Blackrock Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Blackrock Marksman",
@@ -3972,7 +4307,10 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ember Seer",
@@ -4002,7 +4340,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Pyromancer"
+    "upgradesTo": "Pyromancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Pyromancer",
@@ -4036,7 +4377,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Twilight Flamecaller"
+    "upgradesTo": "Twilight Flamecaller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Twilight Flamecaller",
@@ -4068,7 +4412,10 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Core Hound Handler",
@@ -4100,7 +4447,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Core Hound Rider"
+    "upgradesTo": "Core Hound Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Core Hound Rider",
@@ -4132,7 +4482,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Molten Charger"
+    "upgradesTo": "Molten Charger",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Molten Charger",
@@ -4162,7 +4515,10 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dark Iron Golem",
@@ -4187,7 +4543,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Molten Colossus"
+    "upgradesTo": "Molten Colossus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Molten Colossus",
@@ -4212,7 +4571,10 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Flame Mortar",
@@ -4244,7 +4606,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Magma Cannon"
+    "upgradesTo": "Magma Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Magma Cannon",
@@ -4274,7 +4639,10 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ashtender",
@@ -4307,7 +4675,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Flamekeeper"
+    "upgradesTo": "Flamekeeper",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Flamekeeper",
@@ -4340,7 +4711,10 @@
     "uniqueTo": "Dark Iron Dwarves",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Shadowforge Priest"
+    "upgradesTo": "Shadowforge Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shadowforge Priest",
@@ -4371,7 +4745,10 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tinker Brawler",
@@ -4396,7 +4773,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Gnomeregan Infantry"
+    "upgradesTo": "Gnomeregan Infantry",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gnomeregan Infantry",
@@ -4423,7 +4803,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Mechagnome Trooper"
+    "upgradesTo": "Mechagnome Trooper",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mechagnome Trooper",
@@ -4449,7 +4832,10 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Wrench Guard",
@@ -4476,7 +4862,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Shieldbot"
+    "upgradesTo": "Shieldbot",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shieldbot",
@@ -4503,7 +4892,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Gnomeregan Sentinel"
+    "upgradesTo": "Gnomeregan Sentinel",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gnomeregan Sentinel",
@@ -4526,7 +4918,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Gnomes",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Surveyor",
@@ -4540,7 +4935,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -4571,7 +4967,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -4602,7 +4999,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -4643,7 +5041,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Gnomish Rifleman"
+    "upgradesTo": "Gnomish Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gnomish Rifleman",
@@ -4673,7 +5074,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Death Ray Gunner"
+    "upgradesTo": "Death Ray Gunner",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Death Ray Gunner",
@@ -4700,7 +5104,10 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Illusionist",
@@ -4729,7 +5136,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Gnome Mage"
+    "upgradesTo": "Gnome Mage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gnome Mage",
@@ -4762,7 +5172,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Arcanomancer"
+    "upgradesTo": "Arcanomancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcanomancer",
@@ -4793,7 +5206,10 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mechanostrider Rider",
@@ -4825,7 +5241,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Mechanostrider Lancer"
+    "upgradesTo": "Mechanostrider Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mechanostrider Lancer",
@@ -4854,7 +5273,10 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spider Tank",
@@ -4878,7 +5300,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Mechano-Tank"
+    "upgradesTo": "Mechano-Tank",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mechano-Tank",
@@ -4898,7 +5323,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Gnomes",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gnomish Bombardier",
@@ -4926,7 +5354,8 @@
       }
     ],
     "promotions": [
-      "Indirect Fire"
+      "Indirect Fire",
+      "Wayfarer"
     ],
     "uniqueTo": "Gnomes",
     "replaces": "Ballista",
@@ -4977,6 +5406,9 @@
       {
         "text": "Upgrades from Gnomish Bombardier or Goblin Sapper."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -5006,7 +5438,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Gnomish Bomber"
+    "upgradesTo": "Gnomish Bomber",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gnomish Bomber",
@@ -5036,7 +5471,10 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Field Medic",
@@ -5069,7 +5507,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Decontaminator"
+    "upgradesTo": "Decontaminator",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Decontaminator",
@@ -5102,7 +5543,10 @@
     "uniqueTo": "Gnomes",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Chief Surgeon"
+    "upgradesTo": "Chief Surgeon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Chief Surgeon",
@@ -5133,7 +5577,10 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Glaive Initiate",
@@ -5161,7 +5608,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Sentinel"
+    "upgradesTo": "Sentinel",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sentinel",
@@ -5194,7 +5644,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Warden"
+    "upgradesTo": "Warden",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Warden",
@@ -5224,7 +5677,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Grove Keeper",
@@ -5253,7 +5709,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Grove Guardian"
+    "upgradesTo": "Grove Guardian",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Grove Guardian",
@@ -5282,7 +5741,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Watcher"
+    "upgradesTo": "Watcher",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Watcher",
@@ -5308,7 +5770,10 @@
       "[+15]% Strength <when fighting in [Forest] tiles>"
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shadowmeld Scout",
@@ -5324,7 +5789,8 @@
       "[+15]% Strength <when fighting in [Forest] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -5357,7 +5823,8 @@
       "[+15]% Strength <when fighting in [Forest] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -5390,7 +5857,8 @@
       "[+15]% Strength <when fighting in [Forest] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -5436,7 +5904,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Sentinel Marksman"
+    "upgradesTo": "Sentinel Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sentinel Marksman",
@@ -5465,7 +5936,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Druid of the Talon",
@@ -5499,7 +5973,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Moon Adept"
+    "upgradesTo": "Moon Adept",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Moon Adept",
@@ -5534,7 +6011,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Keeper of the Grove"
+    "upgradesTo": "Keeper of the Grove",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Keeper of the Grove",
@@ -5570,7 +6050,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Nightsaber Rider",
@@ -5603,7 +6086,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Huntress"
+    "upgradesTo": "Huntress",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Huntress",
@@ -5641,7 +6127,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Moonguard Huntress"
+    "upgradesTo": "Moonguard Huntress",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Moonguard Huntress",
@@ -5672,7 +6161,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Druid of the Claw",
@@ -5703,7 +6195,10 @@
     ],
     "uniqueTo": "Night Elves",
     "obsoleteTech": "Steel Forged Swords",
-    "upgradesTo": "Ancient of War"
+    "upgradesTo": "Ancient of War",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ancient of War",
@@ -5734,7 +6229,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Mountain Giant"
+    "upgradesTo": "Mountain Giant",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mountain Giant",
@@ -5761,7 +6259,10 @@
       "[+25]% Strength <vs cities> <when attacking>"
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Glaive Thrower",
@@ -5791,7 +6292,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Ancient Stone Thrower"
+    "upgradesTo": "Ancient Stone Thrower",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ancient Stone Thrower",
@@ -5821,7 +6325,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elven Skiff",
@@ -5866,7 +6373,10 @@
         "text": "Upgrades to Elven Destroyer or Night Elf Destroyer or Sunreaver Destroyer."
       }
     ],
-    "obsoleteTech": "Seafaring"
+    "obsoleteTech": "Seafaring",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Night Elf Destroyer",
@@ -5894,7 +6404,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Moonwing Warship"
+    "upgradesTo": "Moonwing Warship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Moonwing Warship",
@@ -5920,7 +6433,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Night Elves",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hippogryph Rider",
@@ -5955,7 +6471,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Chimaera"
+    "upgradesTo": "Chimaera",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Chimaera",
@@ -5988,7 +6507,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dryad",
@@ -6021,7 +6543,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Cenarion Druid"
+    "upgradesTo": "Cenarion Druid",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cenarion Druid",
@@ -6054,7 +6579,10 @@
     "uniqueTo": "Night Elves",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Priestess of the Moon"
+    "upgradesTo": "Priestess of the Moon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Priestess of the Moon",
@@ -6088,7 +6616,10 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Swordsman",
@@ -6131,7 +6662,10 @@
         "text": "Upgrades to Elven Blade or Spellbreaker."
       }
     ],
-    "obsoleteTech": "Iron Forged Swords"
+    "obsoleteTech": "Iron Forged Swords",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elven Blade",
@@ -6158,7 +6692,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Silver Covenant Champion"
+    "upgradesTo": "Silver Covenant Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Silver Covenant Champion",
@@ -6183,7 +6720,10 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spearguard",
@@ -6227,7 +6767,10 @@
         "text": "Upgrades to Quel'Thalas Guardian or Silvermoon Guardian."
       }
     ],
-    "obsoleteTech": "Arathi Law"
+    "obsoleteTech": "Arathi Law",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Quel'Thalas Guardian",
@@ -6254,7 +6797,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Sunwell Guard"
+    "upgradesTo": "Sunwell Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunwell Guard",
@@ -6277,7 +6823,10 @@
     ],
     "uniques": [],
     "uniqueTo": "High Elves",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Forest Scout",
@@ -6312,7 +6861,8 @@
       "Unavailable <for [Barbarians] Civilizations> <hidden from users>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -6368,7 +6918,8 @@
       "Can upgrade to [Reliquary Shadowstalker] <for [Blood Elves] Civilizations>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "arrow",
     "civilopediaText": [
@@ -6396,7 +6947,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -6455,7 +7007,10 @@
       "Can upgrade to [Ranger] <for [High Elves] Civilizations>",
       "Can upgrade to [Blood Elf Ranger] <for [Blood Elves] Civilizations>"
     ],
-    "obsoleteTech": "Scholarship"
+    "obsoleteTech": "Scholarship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ranger",
@@ -6482,7 +7037,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Ranger-Lord"
+    "upgradesTo": "Ranger-Lord",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ranger-Lord",
@@ -6512,7 +7070,10 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Apprentice",
@@ -6558,7 +7119,10 @@
         "text": "Upgrades to Blood Mage or Sorceress."
       }
     ],
-    "obsoleteTech": "Philosophy"
+    "obsoleteTech": "Philosophy",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sorceress",
@@ -6591,7 +7155,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Magister"
+    "upgradesTo": "Magister",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Magister",
@@ -6641,6 +7208,9 @@
       {
         "text": "Upgrades from Blood Mage or Sorceress."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -6672,7 +7242,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Elven Knight"
+    "upgradesTo": "Elven Knight",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elven Knight",
@@ -6703,7 +7276,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Silver Covenant Lancer"
+    "upgradesTo": "Silver Covenant Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Silver Covenant Lancer",
@@ -6732,7 +7308,10 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elven Ballista",
@@ -6781,7 +7360,10 @@
         "text": "Upgrades to Arcane Ballista or Mana Bomb Launcher."
       }
     ],
-    "obsoleteTech": "Alchemy"
+    "obsoleteTech": "Alchemy",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcane Ballista",
@@ -6811,7 +7393,10 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elven Destroyer",
@@ -6836,7 +7421,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Silver Covenant Warship"
+    "upgradesTo": "Silver Covenant Warship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Silver Covenant Warship",
@@ -6862,7 +7450,10 @@
     ],
     "uniques": [],
     "uniqueTo": "High Elves",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dragonhawk Scout",
@@ -6894,7 +7485,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Silver Covenant Hippogryph"
+    "upgradesTo": "Silver Covenant Hippogryph",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Silver Covenant Hippogryph",
@@ -6924,7 +7518,10 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Novice Priest",
@@ -6974,7 +7571,10 @@
         "text": "Upgrades to Lightwarden or Sunfury Priest."
       }
     ],
-    "obsoleteTech": "Priesthood"
+    "obsoleteTech": "Priesthood",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lightwarden",
@@ -7007,7 +7607,10 @@
     "uniqueTo": "High Elves",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Sunwell High Priest"
+    "upgradesTo": "Sunwell High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunwell High Priest",
@@ -7038,7 +7641,10 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Defender",
@@ -7063,7 +7669,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Vindicator Initiate"
+    "upgradesTo": "Vindicator Initiate",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Vindicator Initiate",
@@ -7090,7 +7699,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Vindicator"
+    "upgradesTo": "Vindicator",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Vindicator",
@@ -7126,7 +7738,10 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Peacekeeper",
@@ -7153,7 +7768,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Exarch's Guard"
+    "upgradesTo": "Exarch's Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Exarch's Guard",
@@ -7176,7 +7794,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Draenei",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Wayfinder",
@@ -7190,7 +7811,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -7221,7 +7843,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -7255,7 +7878,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -7296,7 +7920,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Rangari Archer"
+    "upgradesTo": "Rangari Archer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rangari Archer",
@@ -7326,7 +7953,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Lightforged Marksman"
+    "upgradesTo": "Lightforged Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lightforged Marksman",
@@ -7353,7 +7983,10 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Crystal Adept",
@@ -7382,7 +8015,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Arcanist"
+    "upgradesTo": "Arcanist",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcanist",
@@ -7415,7 +8051,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Artificer Mage"
+    "upgradesTo": "Artificer Mage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Artificer Mage",
@@ -7446,7 +8085,10 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Talbuk Rider",
@@ -7477,7 +8119,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Elekk Rider"
+    "upgradesTo": "Elekk Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elekk Rider",
@@ -7509,7 +8154,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Elekk Lancer"
+    "upgradesTo": "Elekk Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elekk Lancer",
@@ -7538,7 +8186,10 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Crystal Golem",
@@ -7563,7 +8214,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Lightforged Warframe"
+    "upgradesTo": "Lightforged Warframe",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lightforged Warframe",
@@ -7587,7 +8241,10 @@
       "Costs [15] [Mana]"
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Crystal Lance",
@@ -7619,7 +8276,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Lightforged Cannon"
+    "upgradesTo": "Lightforged Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lightforged Cannon",
@@ -7649,7 +8309,10 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Nether Ray Rider",
@@ -7681,7 +8344,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Vindicaar Skiff"
+    "upgradesTo": "Vindicaar Skiff",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Vindicaar Skiff",
@@ -7711,7 +8377,10 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Novice",
@@ -7744,7 +8413,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Anchorite"
+    "upgradesTo": "Anchorite",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Anchorite",
@@ -7777,7 +8449,10 @@
     "uniqueTo": "Draenei",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Exarch"
+    "upgradesTo": "Exarch",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Exarch",
@@ -7812,7 +8487,10 @@
     ],
     "attackSound": "wc_arcane_blast",
     "uniqueTo": "Draenei",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Militia",
@@ -7839,7 +8517,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Worgen Stalker"
+    "upgradesTo": "Worgen Stalker",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Worgen Stalker",
@@ -7878,7 +8559,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Worgen Ravager"
+    "upgradesTo": "Worgen Ravager",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Worgen Ravager",
@@ -7904,7 +8588,10 @@
       }
     ],
     "uniqueTo": "Worgen",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Town Guard",
@@ -7931,7 +8618,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Gilnean Royal Guard"
+    "upgradesTo": "Gilnean Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Royal Guard",
@@ -7958,7 +8648,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Greyguard"
+    "upgradesTo": "Greyguard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Greyguard",
@@ -7981,7 +8674,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Worgen",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gamekeeper",
@@ -7996,7 +8692,8 @@
       "[+10]% Strength <when attacking>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -8028,7 +8725,8 @@
       "[+10]% Strength <when attacking>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -8060,7 +8758,8 @@
       "[+10]% Strength <when attacking>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -8098,7 +8797,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Gilnean Rifleman"
+    "upgradesTo": "Gilnean Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Rifleman",
@@ -8126,7 +8828,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Gilnean Marksman"
+    "upgradesTo": "Gilnean Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Marksman",
@@ -8153,7 +8858,10 @@
       }
     ],
     "uniqueTo": "Worgen",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hedge Witch",
@@ -8182,7 +8890,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Gilnean Mage"
+    "upgradesTo": "Gilnean Mage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Mage",
@@ -8215,7 +8926,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Harvest Arcanist"
+    "upgradesTo": "Harvest Arcanist",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Harvest Arcanist",
@@ -8246,7 +8960,10 @@
       }
     ],
     "uniqueTo": "Worgen",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Horseman",
@@ -8277,7 +8994,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Gilnean Lancer"
+    "upgradesTo": "Gilnean Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gilnean Lancer",
@@ -8308,7 +9028,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Greymane Cavalier"
+    "upgradesTo": "Greymane Cavalier",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Greymane Cavalier",
@@ -8337,7 +9060,10 @@
       }
     ],
     "uniqueTo": "Worgen",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Harvest Golem",
@@ -8362,7 +9088,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Dire Worgen"
+    "upgradesTo": "Dire Worgen",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dire Worgen",
@@ -8385,7 +9114,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Worgen",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Herbalist",
@@ -8418,7 +9150,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Harvest Witch"
+    "upgradesTo": "Harvest Witch",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Harvest Witch",
@@ -8451,7 +9186,10 @@
     "uniqueTo": "Worgen",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Druid of the Scythe"
+    "upgradesTo": "Druid of the Scythe",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Druid of the Scythe",
@@ -8482,7 +9220,10 @@
       }
     ],
     "uniqueTo": "Worgen",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Deckhand",
@@ -8507,7 +9248,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Kul Tiran Marine"
+    "upgradesTo": "Kul Tiran Marine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kul Tiran Marine",
@@ -8531,7 +9275,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Proudmoore Guard"
+    "upgradesTo": "Proudmoore Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Proudmoore Guard",
@@ -8556,7 +9303,10 @@
       }
     ],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Harbor Watch",
@@ -8583,7 +9333,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Kul Tiran Halberdier"
+    "upgradesTo": "Kul Tiran Halberdier",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kul Tiran Halberdier",
@@ -8610,7 +9363,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Admiralty Shieldbearer"
+    "upgradesTo": "Admiralty Shieldbearer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Admiralty Shieldbearer",
@@ -8633,7 +9389,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lookout",
@@ -8647,7 +9406,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -8678,7 +9438,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -8709,7 +9470,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -8750,7 +9512,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Admiralty Gunner"
+    "upgradesTo": "Admiralty Gunner",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Admiralty Gunner",
@@ -8778,7 +9543,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Sharpshooter"
+    "upgradesTo": "Sharpshooter",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Seacaller",
@@ -8807,7 +9575,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Hydromancer"
+    "upgradesTo": "Hydromancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hydromancer",
@@ -8840,7 +9611,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Storm's Wake Tidecaller"
+    "upgradesTo": "Storm's Wake Tidecaller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Storm's Wake Tidecaller",
@@ -8871,7 +9645,10 @@
       }
     ],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kul Tiran Cavalier",
@@ -8902,7 +9679,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Norwington Lancer"
+    "upgradesTo": "Norwington Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Norwington Lancer",
@@ -8931,7 +9711,10 @@
       }
     ],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thornspeaker Bear",
@@ -8956,7 +9739,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Azerite War Machine"
+    "upgradesTo": "Azerite War Machine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Azerite War Machine",
@@ -8979,7 +9765,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Deck Cannon",
@@ -9011,7 +9800,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Azerite Cannon"
+    "upgradesTo": "Azerite Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Azerite Cannon",
@@ -9041,7 +9833,10 @@
       }
     ],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cutter",
@@ -9069,7 +9864,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Galley",
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "Frigate"
+    "upgradesTo": "Frigate",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kul Tiran Man-o'-War",
@@ -9095,7 +9893,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Kul Tirans",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ship's Mender",
@@ -9128,7 +9929,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Tidesage"
+    "upgradesTo": "Tidesage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tidesage",
@@ -9161,7 +9965,10 @@
     "uniqueTo": "Kul Tirans",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Thornspeaker"
+    "upgradesTo": "Thornspeaker",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thornspeaker",
@@ -9192,7 +9999,10 @@
       }
     ],
     "uniqueTo": "Kul Tirans",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Grunt",
@@ -9220,7 +10030,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Warsong Reaver"
+    "upgradesTo": "Warsong Reaver",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Warsong Reaver",
@@ -9246,7 +10059,10 @@
       }
     ],
     "uniqueTo": "Orcs",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Burrow Watcher",
@@ -9273,7 +10089,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Orgrimmar Guard"
+    "upgradesTo": "Orgrimmar Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Orgrimmar Guard",
@@ -9300,7 +10119,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Kor'kron Guard"
+    "upgradesTo": "Kor'kron Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kor'kron Guard",
@@ -9326,7 +10148,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Orcs",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Wolf Scout",
@@ -9340,7 +10165,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -9372,7 +10198,8 @@
       "[+25]% Strength <when attacking>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -9434,7 +10261,10 @@
       "Can upgrade to [Headhunter] <for [Trolls] Civilizations>",
       "Can upgrade to [Headhunter] <for [Zandalari Trolls] Civilizations>"
     ],
-    "obsoleteTech": "Scholarship"
+    "obsoleteTech": "Scholarship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Axe Thrower",
@@ -9467,7 +10297,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Orc Hunter"
+    "upgradesTo": "Orc Hunter",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Orc Hunter",
@@ -9494,7 +10327,10 @@
       }
     ],
     "uniqueTo": "Orcs",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Necrolyte",
@@ -9526,7 +10362,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Warlock"
+    "upgradesTo": "Warlock",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Warlock",
@@ -9562,7 +10401,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Shadow Council Warlock"
+    "upgradesTo": "Shadow Council Warlock",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shadow Council Warlock",
@@ -9593,7 +10435,10 @@
       }
     ],
     "uniqueTo": "Orcs",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Wolf Rider",
@@ -9622,7 +10467,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Raider"
+    "upgradesTo": "Raider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Raider",
@@ -9652,7 +10500,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Warsong Outrider"
+    "upgradesTo": "Warsong Outrider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Warsong Outrider",
@@ -9681,7 +10532,10 @@
       }
     ],
     "uniqueTo": "Orcs",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ogre Brute",
@@ -9709,7 +10563,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Ogre Mauler"
+    "upgradesTo": "Ogre Mauler",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ogre Mauler",
@@ -9729,7 +10586,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Orcs",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Demolisher",
@@ -9778,7 +10638,10 @@
       }
     ],
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Horde Siege Engine"
+    "upgradesTo": "Horde Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Horde Siege Engine",
@@ -9822,6 +10685,9 @@
       {
         "text": "Upgrades from Demolisher."
       }
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -9863,7 +10729,10 @@
       }
     ],
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "Destroyer"
+    "upgradesTo": "Destroyer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Destroyer",
@@ -9903,7 +10772,10 @@
       }
     ],
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Juggernaught"
+    "upgradesTo": "Juggernaught",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Juggernaught",
@@ -9945,6 +10817,9 @@
       "Unavailable <for [Naga] Civilizations> <hidden from users>",
       "Unavailable <for [City-States] Civilizations> <hidden from users>",
       "Unavailable <for [Barbarians] Civilizations> <hidden from users>"
+    ],
+    "promotions": [
+      "Wayfarer"
     ]
   },
   {
@@ -9997,7 +10872,10 @@
         "text": "Upgrades to Thunder Wyvern or Zeppelin."
       }
     ],
-    "obsoleteTech": "Steamworks"
+    "obsoleteTech": "Steamworks",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zeppelin",
@@ -10030,7 +10908,10 @@
       }
     ],
     "uniqueTo": "Orcs",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Apprentice Shaman",
@@ -10063,7 +10944,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Earthen Shaman"
+    "upgradesTo": "Earthen Shaman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Earthen Shaman",
@@ -10096,7 +10980,10 @@
     "uniqueTo": "Orcs",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Far Seer"
+    "upgradesTo": "Far Seer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Far Seer",
@@ -10131,7 +11018,10 @@
     ],
     "attackSound": "wc_arcane_blast",
     "uniqueTo": "Orcs",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Brave",
@@ -10177,7 +11067,10 @@
         "text": "Upgrades to Highmountain Warbrave or Tauren Warrior."
       }
     ],
-    "obsoleteTech": "Iron Forged Swords"
+    "obsoleteTech": "Iron Forged Swords",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tauren Warrior",
@@ -10205,7 +11098,10 @@
     "uniqueTo": "Tauren",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Bloodhoof Champion"
+    "upgradesTo": "Bloodhoof Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bloodhoof Champion",
@@ -10232,7 +11128,10 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Totem Guard",
@@ -10276,7 +11175,10 @@
         "text": "Upgrades to Bluffwatcher or Skyhorn Sentinel."
       }
     ],
-    "obsoleteTech": "Arathi Law"
+    "obsoleteTech": "Arathi Law",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bluffwatcher",
@@ -10308,7 +11210,10 @@
     "uniqueTo": "Tauren",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Thunder Bluff Protector"
+    "upgradesTo": "Thunder Bluff Protector",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thunder Bluff Protector",
@@ -10334,7 +11239,10 @@
       "[+15]% Strength <when fighting in [Plains] tiles>"
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Longwalker",
@@ -10349,7 +11257,8 @@
       "[+15]% Strength <when fighting in [Plains] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -10384,7 +11293,8 @@
       "[+15]% Strength <when fighting in [Plains] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -10416,7 +11326,8 @@
       "[+15]% Strength <when fighting in [Plains] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -10475,7 +11386,10 @@
       "Can upgrade to [Tauren Hunter] <for [Tauren] Civilizations>",
       "Can upgrade to [Highmountain Hunter] <for [Highmountain Tauren] Civilizations>"
     ],
-    "obsoleteTech": "Scholarship"
+    "obsoleteTech": "Scholarship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tauren Hunter",
@@ -10506,7 +11420,10 @@
     "uniqueTo": "Tauren",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Longrifle Hunter"
+    "upgradesTo": "Longrifle Hunter",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Longrifle Hunter",
@@ -10534,7 +11451,10 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mystic",
@@ -10580,7 +11500,10 @@
         "text": "Upgrades to Rivermane Shaman or Spirit Walker."
       }
     ],
-    "obsoleteTech": "Philosophy"
+    "obsoleteTech": "Philosophy",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spirit Walker",
@@ -10617,7 +11540,10 @@
     "uniqueTo": "Tauren",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Elder Shaman"
+    "upgradesTo": "Elder Shaman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elder Shaman",
@@ -10649,7 +11575,10 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kodo Rider",
@@ -10681,7 +11610,10 @@
     "uniqueTo": "Tauren",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Kodo War Rider"
+    "upgradesTo": "Kodo War Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kodo War Rider",
@@ -10711,7 +11643,10 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kodo Beast",
@@ -10759,7 +11694,10 @@
       }
     ],
     "obsoleteTech": "Steel Forged Swords",
-    "upgradesTo": "War Kodo"
+    "upgradesTo": "War Kodo",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "War Kodo",
@@ -10802,7 +11740,10 @@
       "Can upgrade to [Chieftain's Guard] <for [Tauren] Civilizations>",
       "Can upgrade to [Bloodtotem Brute] <for [Highmountain Tauren] Civilizations>"
     ],
-    "obsoleteTech": "Steamworks"
+    "obsoleteTech": "Steamworks",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Chieftain's Guard",
@@ -10828,7 +11769,10 @@
       "[+15]% Strength <when fighting in [Plains] tiles>"
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thunder Wyvern",
@@ -10858,7 +11802,10 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Herbwalker",
@@ -10908,7 +11855,10 @@
         "text": "Upgrades to Druid of the Plains or Spiritwalker."
       }
     ],
-    "obsoleteTech": "Priesthood"
+    "obsoleteTech": "Priesthood",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Druid of the Plains",
@@ -10941,7 +11891,10 @@
     "uniqueTo": "Tauren",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Sunwalker"
+    "upgradesTo": "Sunwalker",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunwalker",
@@ -10973,7 +11926,10 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Highmountain Warbrave",
@@ -11001,7 +11957,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Thunder Totem Champion"
+    "upgradesTo": "Thunder Totem Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thunder Totem Champion",
@@ -11028,7 +11987,10 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Skyhorn Sentinel",
@@ -11057,7 +12019,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Highmountain Protector"
+    "upgradesTo": "Highmountain Protector",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Highmountain Protector",
@@ -11083,7 +12048,10 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tracker",
@@ -11098,7 +12066,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -11130,7 +12099,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -11162,7 +12132,8 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -11208,7 +12179,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Eagle-Eye Marksman"
+    "upgradesTo": "Eagle-Eye Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Eagle-Eye Marksman",
@@ -11236,7 +12210,10 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rivermane Shaman",
@@ -11270,7 +12247,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Highmountain Stormcaller"
+    "upgradesTo": "Highmountain Stormcaller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Highmountain Stormcaller",
@@ -11302,7 +12282,10 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Thunderhoof Rider",
@@ -11332,7 +12315,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Moose Lancer"
+    "upgradesTo": "Moose Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Moose Lancer",
@@ -11362,7 +12348,10 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bloodtotem Brute",
@@ -11388,7 +12377,10 @@
       "[+20]% Strength <when fighting in [Hill] tiles>"
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Skyhorn Eagle Rider",
@@ -11420,7 +12412,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Great Eagle Warrior"
+    "upgradesTo": "Great Eagle Warrior",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Great Eagle Warrior",
@@ -11450,7 +12445,10 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spiritwalker",
@@ -11483,7 +12481,10 @@
     "uniqueTo": "Highmountain Tauren",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Rivermane Elder"
+    "upgradesTo": "Rivermane Elder",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rivermane Elder",
@@ -11514,7 +12515,10 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Jungle Fighter",
@@ -11542,7 +12546,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Troll Berserker"
+    "upgradesTo": "Troll Berserker",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Troll Berserker",
@@ -11580,7 +12587,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Darkspear Champion"
+    "upgradesTo": "Darkspear Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Darkspear Champion",
@@ -11607,7 +12617,10 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spear Guard",
@@ -11636,7 +12649,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Darkspear Warrior"
+    "upgradesTo": "Darkspear Warrior",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Darkspear Warrior",
@@ -11665,7 +12681,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Darkspear Guardian"
+    "upgradesTo": "Darkspear Guardian",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Darkspear Guardian",
@@ -11691,7 +12710,10 @@
       "Double movement in [Jungle]"
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Jungle Scout",
@@ -11726,7 +12748,8 @@
       "Unavailable <for [Barbarians] Civilizations> <hidden from users>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -11775,7 +12798,8 @@
       "Can upgrade to [Zanchuli Assassin] <for [Zandalari Trolls] Civilizations>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -11802,7 +12826,8 @@
       "Double movement in [Jungle]"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "wc_arcane_blast",
     "civilopediaText": [
@@ -11878,7 +12903,10 @@
       "Can upgrade to [Darkspear Axe Thrower] <for [Trolls] Civilizations>",
       "Can upgrade to [Rastari Marksman] <for [Zandalari Trolls] Civilizations>"
     ],
-    "obsoleteTech": "Blackpowder"
+    "obsoleteTech": "Blackpowder",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Darkspear Axe Thrower",
@@ -11907,7 +12935,10 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hexer",
@@ -11953,7 +12984,10 @@
         "text": "Upgrades to Hex Priest or Hexlord."
       }
     ],
-    "obsoleteTech": "Philosophy"
+    "obsoleteTech": "Philosophy",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hex Priest",
@@ -11988,7 +13022,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Voodoo Master"
+    "upgradesTo": "Voodoo Master",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Voodoo Master",
@@ -12021,7 +13058,10 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Raptor Rider",
@@ -12051,7 +13091,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Darkspear Raptor Lancer"
+    "upgradesTo": "Darkspear Raptor Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Darkspear Raptor Lancer",
@@ -12082,7 +13125,10 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "War Bear",
@@ -12110,7 +13156,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Dire Troll"
+    "upgradesTo": "Dire Troll",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dire Troll",
@@ -12139,7 +13188,10 @@
       "Double movement in [Jungle]"
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Troll Canoe",
@@ -12167,7 +13219,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Galley",
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "Destroyer"
+    "upgradesTo": "Destroyer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Batrider",
@@ -12198,7 +13253,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Bat Lord"
+    "upgradesTo": "Bat Lord",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bat Lord",
@@ -12228,7 +13286,10 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Herb Doctor",
@@ -12261,7 +13322,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Witch Doctor"
+    "upgradesTo": "Witch Doctor",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Witch Doctor",
@@ -12294,7 +13358,10 @@
     "uniqueTo": "Trolls",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Loa Priest"
+    "upgradesTo": "Loa Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Loa Priest",
@@ -12325,7 +13392,10 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zandalari Warrior",
@@ -12353,7 +13423,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Blood Guard"
+    "upgradesTo": "Blood Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Blood Guard",
@@ -12383,7 +13456,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Zandalari Champion"
+    "upgradesTo": "Zandalari Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zandalari Champion",
@@ -12410,7 +13486,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Temple Guard",
@@ -12439,7 +13518,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Rastari Enforcer"
+    "upgradesTo": "Rastari Enforcer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rastari Enforcer",
@@ -12468,7 +13550,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Golden Guard"
+    "upgradesTo": "Golden Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Golden Guard",
@@ -12497,7 +13582,10 @@
       "Double movement in [Jungle]"
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zanchuli Assassin",
@@ -12513,7 +13601,8 @@
       "Double movement in [Jungle]"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -12557,7 +13646,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hexlord",
@@ -12595,7 +13687,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Zanchuli Witch Doctor"
+    "upgradesTo": "Zanchuli Witch Doctor",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zanchuli Witch Doctor",
@@ -12628,7 +13723,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Raptor Skirmisher",
@@ -12661,7 +13759,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Ravasaur Rider"
+    "upgradesTo": "Ravasaur Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ravasaur Rider",
@@ -12694,7 +13795,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Zandalari Beastcaller"
+    "upgradesTo": "Zandalari Beastcaller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zandalari Beastcaller",
@@ -12725,7 +13829,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Direhorn Rider",
@@ -12752,7 +13859,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Brutosaur"
+    "upgradesTo": "Brutosaur",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Brutosaur",
@@ -12781,7 +13891,10 @@
       "Double movement in [Jungle]"
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zandalari Ballista",
@@ -12813,7 +13926,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Devilsaur Siege Beast"
+    "upgradesTo": "Devilsaur Siege Beast",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Devilsaur Siege Beast",
@@ -12843,7 +13959,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zandalari Canoe",
@@ -12871,7 +13990,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Galley",
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "Zandalari Warship"
+    "upgradesTo": "Zandalari Warship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Zandalari Warship",
@@ -12899,7 +14021,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Golden Fleet Dreadnought"
+    "upgradesTo": "Golden Fleet Dreadnought",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Golden Fleet Dreadnought",
@@ -12925,7 +14050,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Pterrordax Rider",
@@ -12957,7 +14085,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Pa'ku's Windrider"
+    "upgradesTo": "Pa'ku's Windrider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Pa'ku's Windrider",
@@ -12987,7 +14118,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Loa Speaker",
@@ -13020,7 +14154,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Loa Herald"
+    "upgradesTo": "Loa Herald",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Loa Herald",
@@ -13057,7 +14194,10 @@
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Prelate"
+    "upgradesTo": "Prelate",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Prelate",
@@ -13092,7 +14232,10 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spellbreaker",
@@ -13127,7 +14270,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Sunfury Blade"
+    "upgradesTo": "Sunfury Blade",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunfury Blade",
@@ -13152,7 +14298,10 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Silvermoon Guardian",
@@ -13179,7 +14328,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Quel'Thalas Royal Guard"
+    "upgradesTo": "Quel'Thalas Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Quel'Thalas Royal Guard",
@@ -13202,7 +14354,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Blood Elves",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Reliquary Shadowstalker",
@@ -13216,7 +14371,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -13261,7 +14417,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Sunfury Marksman"
+    "upgradesTo": "Sunfury Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunfury Marksman",
@@ -13288,7 +14447,10 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Blood Mage",
@@ -13321,7 +14483,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Magister"
+    "upgradesTo": "Magister",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hawkstrider Rider",
@@ -13352,7 +14517,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Hawkstrider Lancer"
+    "upgradesTo": "Hawkstrider Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hawkstrider Lancer",
@@ -13383,7 +14551,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Blood Knight"
+    "upgradesTo": "Blood Knight",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Blood Knight",
@@ -13420,7 +14591,10 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcane Golem",
@@ -13445,7 +14619,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Fel Reaver"
+    "upgradesTo": "Fel Reaver",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Fel Reaver",
@@ -13468,7 +14645,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Blood Elves",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mana Bomb Launcher",
@@ -13498,7 +14678,10 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunreaver Destroyer",
@@ -13526,7 +14709,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Sunreaver Warship"
+    "upgradesTo": "Sunreaver Warship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunreaver Warship",
@@ -13552,7 +14738,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Blood Elves",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dragonhawk Rider",
@@ -13583,7 +14772,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Phoenix"
+    "upgradesTo": "Phoenix",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Phoenix",
@@ -13616,7 +14808,10 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunfury Priest",
@@ -13649,7 +14844,10 @@
     "uniqueTo": "Blood Elves",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Sunwell Priest"
+    "upgradesTo": "Sunwell Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sunwell Priest",
@@ -13680,7 +14878,10 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Duskwatch Recruit",
@@ -13705,7 +14906,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Spellblade"
+    "upgradesTo": "Spellblade",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spellblade",
@@ -13732,7 +14936,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Felsworn Blade"
+    "upgradesTo": "Felsworn Blade",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Felsworn Blade",
@@ -13757,7 +14964,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gate Warden",
@@ -13784,7 +14994,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Duskwatch Sentinel"
+    "upgradesTo": "Duskwatch Sentinel",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Duskwatch Sentinel",
@@ -13810,7 +15023,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Suramar Royal Guard"
+    "upgradesTo": "Suramar Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Suramar Royal Guard",
@@ -13833,7 +15049,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Nightborne",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Courier",
@@ -13847,7 +15066,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -13878,7 +15098,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -13909,7 +15130,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -13950,7 +15172,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Arcane Archer"
+    "upgradesTo": "Arcane Archer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcane Archer",
@@ -13980,7 +15205,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Nightglaive Thrower"
+    "upgradesTo": "Nightglaive Thrower",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Nightglaive Thrower",
@@ -14007,7 +15235,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcanist Adept",
@@ -14036,7 +15267,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Spellweaver"
+    "upgradesTo": "Spellweaver",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Spellweaver",
@@ -14069,7 +15303,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Chronomancer"
+    "upgradesTo": "Chronomancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Chronomancer",
@@ -14103,7 +15340,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Manasaber Rider",
@@ -14134,7 +15374,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Duskwatch Lancer"
+    "upgradesTo": "Duskwatch Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Duskwatch Lancer",
@@ -14163,7 +15406,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcane Construct",
@@ -14188,7 +15434,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Felbound Construct"
+    "upgradesTo": "Felbound Construct",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Felbound Construct",
@@ -14211,7 +15460,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Nightborne",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Suramar Ballista",
@@ -14243,7 +15495,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Leyline Cannon"
+    "upgradesTo": "Leyline Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Leyline Cannon",
@@ -14273,7 +15528,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Arcane Skiff",
@@ -14305,7 +15563,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Manaray Rider"
+    "upgradesTo": "Manaray Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Manaray Rider",
@@ -14335,7 +15596,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Vintner",
@@ -14368,7 +15632,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Shal'dorei Mender"
+    "upgradesTo": "Shal'dorei Mender",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shal'dorei Mender",
@@ -14401,7 +15668,10 @@
     "uniqueTo": "Nightborne",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Nightwell Priest"
+    "upgradesTo": "Nightwell Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Nightwell Priest",
@@ -14432,7 +15702,10 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Risen Soldier",
@@ -14457,7 +15730,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Deathguard"
+    "upgradesTo": "Deathguard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Deathguard",
@@ -14487,7 +15763,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Dreadguard"
+    "upgradesTo": "Dreadguard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dreadguard",
@@ -14512,7 +15791,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bone Guard",
@@ -14539,7 +15821,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Deathguard Sentry"
+    "upgradesTo": "Deathguard Sentry",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Deathguard Sentry",
@@ -14566,7 +15851,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Royal Dreadguard"
+    "upgradesTo": "Royal Dreadguard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Royal Dreadguard",
@@ -14589,7 +15877,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Forsaken",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Deathstalker Recruit",
@@ -14603,7 +15894,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -14636,7 +15928,8 @@
       "Invisible to non-adjacent units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "crossbow",
     "civilopediaText": [
@@ -14664,7 +15957,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -14726,7 +16020,10 @@
       "Can upgrade to [Forsaken Crossbowman] <for [Forsaken] Civilizations>",
       "Can upgrade to [Crypt Fiend] <for [Scourge] Civilizations>"
     ],
-    "obsoleteTech": "Scholarship"
+    "obsoleteTech": "Scholarship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Forsaken Crossbowman",
@@ -14756,7 +16053,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Dark Ranger Marksman"
+    "upgradesTo": "Dark Ranger Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dark Ranger Marksman",
@@ -14783,7 +16083,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Apprentice Necromancer",
@@ -14812,7 +16115,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Shadow Mage"
+    "upgradesTo": "Shadow Mage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shadow Mage",
@@ -14845,7 +16151,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Banshee"
+    "upgradesTo": "Banshee",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Banshee",
@@ -14879,7 +16188,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Skeletal Horseman",
@@ -14910,7 +16222,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Deathguard Rider"
+    "upgradesTo": "Deathguard Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Deathguard Rider",
@@ -14939,7 +16254,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Abomination",
@@ -14994,7 +16312,10 @@
       "Can upgrade to [Flesh Giant] <for [Forsaken] Civilizations>",
       "Can upgrade to [Flesh Titan] <for [Scourge] Civilizations>"
     ],
-    "obsoleteTech": "Steamworks"
+    "obsoleteTech": "Steamworks",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Flesh Giant",
@@ -15017,7 +16338,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Forsaken",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Meat Wagon",
@@ -15070,7 +16394,10 @@
         "text": "Upgrades to Blight Thrower or Plague Catapult."
       }
     ],
-    "obsoleteTech": "Alchemy"
+    "obsoleteTech": "Alchemy",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Blight Thrower",
@@ -15100,7 +16427,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bat Rider",
@@ -15132,7 +16462,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Plague Bat Bomber"
+    "upgradesTo": "Plague Bat Bomber",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Plague Bat Bomber",
@@ -15162,7 +16495,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gravedigger",
@@ -15195,7 +16531,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Apothecary"
+    "upgradesTo": "Apothecary",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Apothecary",
@@ -15231,7 +16570,10 @@
     "uniqueTo": "Forsaken",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Royal Apothecary"
+    "upgradesTo": "Royal Apothecary",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Royal Apothecary",
@@ -15262,7 +16604,10 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bruiser",
@@ -15287,7 +16632,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Goblin Mercenary"
+    "upgradesTo": "Goblin Mercenary",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Mercenary",
@@ -15314,7 +16662,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Bilgewater Bruiser"
+    "upgradesTo": "Bilgewater Bruiser",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bilgewater Bruiser",
@@ -15339,7 +16690,10 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bouncer",
@@ -15366,7 +16720,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Cartel Enforcer"
+    "upgradesTo": "Cartel Enforcer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cartel Enforcer",
@@ -15393,7 +16750,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Steamwheedle Guard"
+    "upgradesTo": "Steamwheedle Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Steamwheedle Guard",
@@ -15416,7 +16776,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Goblins",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Prospector",
@@ -15430,7 +16793,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -15461,7 +16825,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -15492,7 +16857,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -15533,7 +16899,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Goblin Rifleman"
+    "upgradesTo": "Goblin Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Rifleman",
@@ -15563,7 +16932,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Rocket Gunner"
+    "upgradesTo": "Rocket Gunner",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rocket Gunner",
@@ -15590,7 +16962,10 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Alchemist",
@@ -15619,7 +16994,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Goblin Hexer"
+    "upgradesTo": "Goblin Hexer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Hexer",
@@ -15652,7 +17030,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Tinker Mage"
+    "upgradesTo": "Tinker Mage",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tinker Mage",
@@ -15683,7 +17064,10 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Trike Rider",
@@ -15717,7 +17101,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Rocket Trike"
+    "upgradesTo": "Rocket Trike",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rocket Trike",
@@ -15746,7 +17133,10 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Iron Lumberjack",
@@ -15774,7 +17164,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Iron Shredder"
+    "upgradesTo": "Iron Shredder",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Iron Shredder",
@@ -15797,7 +17190,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Goblins",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Sapper",
@@ -15829,7 +17225,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Rocket Battery"
+    "upgradesTo": "Rocket Battery",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tug",
@@ -15857,7 +17256,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Galley",
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "Goblin Gunboat"
+    "upgradesTo": "Goblin Gunboat",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Gunboat",
@@ -15885,7 +17287,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Bilgewater Dreadnought"
+    "upgradesTo": "Bilgewater Dreadnought",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Bilgewater Dreadnought",
@@ -15911,7 +17316,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Goblins",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Goblin Zeppelin",
@@ -15941,7 +17349,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Rocket Bomber"
+    "upgradesTo": "Rocket Bomber",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Rocket Bomber",
@@ -15971,7 +17382,10 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Barker",
@@ -16004,7 +17418,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Hazmat Crew"
+    "upgradesTo": "Hazmat Crew",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Hazmat Crew",
@@ -16037,7 +17454,10 @@
     "uniqueTo": "Goblins",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Chief Medic"
+    "upgradesTo": "Chief Medic",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Chief Medic",
@@ -16068,7 +17488,10 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Pandaren Brawler",
@@ -16095,7 +17518,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Brewmaster"
+    "upgradesTo": "Brewmaster",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Brewmaster",
@@ -16130,7 +17556,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Shado-Pan Warrior"
+    "upgradesTo": "Shado-Pan Warrior",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shado-Pan Warrior",
@@ -16156,7 +17585,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Village Guard",
@@ -16184,7 +17616,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Shado-Pan Monk"
+    "upgradesTo": "Shado-Pan Monk",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shado-Pan Monk",
@@ -16218,7 +17653,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Shado-Pan Wall Guard"
+    "upgradesTo": "Shado-Pan Wall Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shado-Pan Wall Guard",
@@ -16243,7 +17681,10 @@
       "[+10] HP when healing"
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lorewalker",
@@ -16257,7 +17698,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -16288,7 +17730,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -16319,7 +17762,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -16360,7 +17804,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Shado-Pan Archer"
+    "upgradesTo": "Shado-Pan Archer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shado-Pan Archer",
@@ -16390,7 +17837,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Blackguard Marksman"
+    "upgradesTo": "Blackguard Marksman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Blackguard Marksman",
@@ -16417,7 +17867,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Waterspeaker",
@@ -16446,7 +17899,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Jade Stormcaller"
+    "upgradesTo": "Jade Stormcaller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Jade Stormcaller",
@@ -16479,7 +17935,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Jade Sorcerer"
+    "upgradesTo": "Jade Sorcerer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Jade Sorcerer",
@@ -16510,7 +17969,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Yak Rider",
@@ -16541,7 +18003,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Outrider",
     "obsoleteTech": "Animal War Training",
-    "upgradesTo": "Tiger Rider"
+    "upgradesTo": "Tiger Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tiger Rider",
@@ -16572,7 +18037,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Shado-Pan Tiger Lancer"
+    "upgradesTo": "Shado-Pan Tiger Lancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shado-Pan Tiger Lancer",
@@ -16601,7 +18069,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mushan Beast",
@@ -16626,7 +18097,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Jade Serpent Guardian"
+    "upgradesTo": "Jade Serpent Guardian",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Jade Serpent Guardian",
@@ -16649,7 +18123,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Pandaren",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Fireworks Launcher",
@@ -16681,7 +18158,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Keg Catapult"
+    "upgradesTo": "Keg Catapult",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Keg Catapult",
@@ -16711,7 +18191,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Junk",
@@ -16739,7 +18222,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Galley",
     "obsoleteTech": "Seafaring",
-    "upgradesTo": "War Junk"
+    "upgradesTo": "War Junk",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "War Junk",
@@ -16767,7 +18253,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Jade Fleet Flagship"
+    "upgradesTo": "Jade Fleet Flagship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Jade Fleet Flagship",
@@ -16793,7 +18282,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Pandaren",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kite Scout",
@@ -16825,7 +18317,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Cloud Serpent Rider"
+    "upgradesTo": "Cloud Serpent Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cloud Serpent Rider",
@@ -16854,7 +18349,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Brewer",
@@ -16887,7 +18385,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Mistweaver"
+    "upgradesTo": "Mistweaver",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mistweaver",
@@ -16920,7 +18421,10 @@
     "uniqueTo": "Pandaren",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Elder Mistweaver"
+    "upgradesTo": "Elder Mistweaver",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Elder Mistweaver",
@@ -16951,7 +18455,10 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Skeleton Warrior",
@@ -16976,7 +18483,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Ghoul"
+    "upgradesTo": "Ghoul",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ghoul",
@@ -17012,7 +18522,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Vrykul Deathbringer"
+    "upgradesTo": "Vrykul Deathbringer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Vrykul Deathbringer",
@@ -17037,7 +18550,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Skeletal Guard",
@@ -17064,7 +18580,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Crypt Guard"
+    "upgradesTo": "Crypt Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Crypt Guard",
@@ -17091,7 +18610,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Ymirjar Sentinel"
+    "upgradesTo": "Ymirjar Sentinel",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ymirjar Sentinel",
@@ -17114,7 +18636,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Scourge",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Shade",
@@ -17128,7 +18653,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -17159,7 +18685,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -17190,7 +18717,8 @@
       "Can see invisible [Land] units"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -17242,7 +18770,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Nerubian Spitter"
+    "upgradesTo": "Nerubian Spitter",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Nerubian Spitter",
@@ -17269,7 +18800,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cultist",
@@ -17298,7 +18832,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Necromancer"
+    "upgradesTo": "Necromancer",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Necromancer",
@@ -17334,7 +18871,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Lich"
+    "upgradesTo": "Lich",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Lich",
@@ -17368,7 +18908,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Skeletal Rider",
@@ -17399,7 +18942,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Death Knight"
+    "upgradesTo": "Death Knight",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Death Knight",
@@ -17439,7 +18985,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Flesh Titan",
@@ -17462,7 +19011,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Scourge",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Plague Catapult",
@@ -17492,7 +19044,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Ghost Ship",
@@ -17520,7 +19075,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Frigate",
     "obsoleteTech": "Navigation",
-    "upgradesTo": "Scourge Dreadnought"
+    "upgradesTo": "Scourge Dreadnought",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Scourge Dreadnought",
@@ -17546,7 +19104,10 @@
     ],
     "uniques": [],
     "uniqueTo": "Scourge",
-    "replaces": "Battleship"
+    "replaces": "Battleship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Gargoyle",
@@ -17581,7 +19142,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Frost Wyrm"
+    "upgradesTo": "Frost Wyrm",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Frost Wyrm",
@@ -17610,7 +19174,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Cult Initiate",
@@ -17644,7 +19211,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Priest of the Damned"
+    "upgradesTo": "Priest of the Damned",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Priest of the Damned",
@@ -17677,7 +19247,10 @@
     "uniqueTo": "Scourge",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "Obsidian Statue"
+    "upgradesTo": "Obsidian Statue",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Obsidian Statue",
@@ -17711,7 +19284,10 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mur'gul Reaver",
@@ -17738,7 +19314,10 @@
     "uniqueTo": "Naga",
     "replaces": "Militia",
     "obsoleteTech": "Iron Forged Swords",
-    "upgradesTo": "Myrmidon"
+    "upgradesTo": "Myrmidon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Myrmidon",
@@ -17766,7 +19345,10 @@
     "uniqueTo": "Naga",
     "replaces": "Footman",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Azshara's Royal Guard"
+    "upgradesTo": "Azshara's Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Azshara's Royal Guard",
@@ -17792,7 +19374,10 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "Champion"
+    "replaces": "Champion",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tidewarden",
@@ -17820,7 +19405,10 @@
     "uniqueTo": "Naga",
     "replaces": "Spearman",
     "obsoleteTech": "Arathi Law",
-    "upgradesTo": "Naga Sentinel"
+    "upgradesTo": "Naga Sentinel",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Naga Sentinel",
@@ -17848,7 +19436,10 @@
     "uniqueTo": "Naga",
     "replaces": "Man-at-Arms",
     "obsoleteTech": "Mithril Forged Swords",
-    "upgradesTo": "Coilfang Defender"
+    "upgradesTo": "Coilfang Defender",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Coilfang Defender",
@@ -17873,7 +19464,10 @@
       "[+20]% Strength <when fighting in [Coast] tiles>"
     ],
     "uniqueTo": "Naga",
-    "replaces": "Royal Guard"
+    "replaces": "Royal Guard",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Mur'gul Scout",
@@ -17888,7 +19482,8 @@
       "[+20]% Strength <when fighting in [Coast] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -17920,7 +19515,8 @@
       "[+20]% Strength <when fighting in [Coast] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -17952,7 +19548,8 @@
       "[+20]% Strength <when fighting in [Coast] tiles>"
     ],
     "promotions": [
-      "Ignore terrain cost"
+      "Ignore terrain cost",
+      "Wayfarer"
     ],
     "attackSound": "nonmetalhit",
     "civilopediaText": [
@@ -17995,7 +19592,10 @@
     "uniqueTo": "Naga",
     "replaces": "Archer",
     "obsoleteTech": "Scholarship",
-    "upgradesTo": "Snap Dragon"
+    "upgradesTo": "Snap Dragon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Snap Dragon",
@@ -18025,7 +19625,10 @@
     "uniqueTo": "Naga",
     "replaces": "Crossbowman",
     "obsoleteTech": "Blackpowder",
-    "upgradesTo": "Coilfang Harpooner"
+    "upgradesTo": "Coilfang Harpooner",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Coilfang Harpooner",
@@ -18053,7 +19656,10 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "Rifleman"
+    "replaces": "Rifleman",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Siren",
@@ -18086,7 +19692,10 @@
     "uniqueTo": "Naga",
     "replaces": "Conjurer",
     "obsoleteTech": "Philosophy",
-    "upgradesTo": "Sea Witch"
+    "upgradesTo": "Sea Witch",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sea Witch",
@@ -18123,7 +19732,10 @@
     "uniqueTo": "Naga",
     "replaces": "Mage",
     "obsoleteTech": "Arcane Science",
-    "upgradesTo": "Tidemistress"
+    "upgradesTo": "Tidemistress",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tidemistress",
@@ -18155,7 +19767,10 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "Kirin Tor Magus"
+    "replaces": "Kirin Tor Magus",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Seahorse Rider",
@@ -18187,7 +19802,10 @@
     "uniqueTo": "Naga",
     "replaces": "Knight",
     "obsoleteTech": "War Doctrine",
-    "upgradesTo": "Sea Serpent Rider"
+    "upgradesTo": "Sea Serpent Rider",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sea Serpent Rider",
@@ -18217,7 +19835,10 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "Paladin"
+    "replaces": "Paladin",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Dragon Turtle",
@@ -18247,7 +19868,10 @@
     "uniqueTo": "Naga",
     "replaces": "Steam Tank",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Sea Giant"
+    "upgradesTo": "Sea Giant",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Sea Giant",
@@ -18272,7 +19896,10 @@
       "[+20]% Strength <when fighting in [Coast] tiles>"
     ],
     "uniqueTo": "Naga",
-    "replaces": "Siege Engine"
+    "replaces": "Siege Engine",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tidal Guardian",
@@ -18304,7 +19931,10 @@
     "uniqueTo": "Naga",
     "replaces": "Ballista",
     "obsoleteTech": "Alchemy",
-    "upgradesTo": "Kraken Caller"
+    "upgradesTo": "Kraken Caller",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Kraken Caller",
@@ -18334,7 +19964,10 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "Cannon"
+    "replaces": "Cannon",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Couatl",
@@ -18366,7 +19999,10 @@
     "uniqueTo": "Naga",
     "replaces": "Gyrocopter",
     "obsoleteTech": "Steamworks",
-    "upgradesTo": "Storm Couatl"
+    "upgradesTo": "Storm Couatl",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Storm Couatl",
@@ -18396,7 +20032,10 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "Gunship"
+    "replaces": "Gunship",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tidecaller",
@@ -18429,7 +20068,10 @@
     "uniqueTo": "Naga",
     "replaces": "Cleric",
     "obsoleteTech": "Priesthood",
-    "upgradesTo": "Tidepriestess"
+    "upgradesTo": "Tidepriestess",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "Tidepriestess",
@@ -18462,7 +20104,10 @@
     "uniqueTo": "Naga",
     "replaces": "Priest of the Light",
     "obsoleteTech": "Choral Hymns",
-    "upgradesTo": "High Tidepriestess"
+    "upgradesTo": "High Tidepriestess",
+    "promotions": [
+      "Wayfarer"
+    ]
   },
   {
     "name": "High Tidepriestess",
@@ -18493,6 +20138,9 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "High Priest"
+    "replaces": "High Priest",
+    "promotions": [
+      "Wayfarer"
+    ]
   }
 ]

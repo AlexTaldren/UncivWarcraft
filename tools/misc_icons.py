@@ -282,7 +282,7 @@ PROMOTIONS = {
     "Aerial Targeting": (BI.target, "bolt"), "Skyguard Patrol": (wing, "eye"), "Long Flight": T("Navigation"), "Field Repairs": BI.wrench,
     "Mobility": boot, "Armor Piercing": pierce, "Defend": BI.shield, "March": lambda i: TI._banner(i, 16), "Sentry": BI.tower,
     "Rapid Fire": T("Long Rifles"), "Ambush": BI.mask, "Bombardment": T("Siege Barrage"), "Morale": BI.banner, "Rejuvenation": T("Soil Enrichment"),
-    "Ignore terrain cost": chevrons, "Devout": BI.brazier,
+    "Wayfarer": BI.stones, "Ignore terrain cost": chevrons, "Devout": BI.brazier,
     "Hero's Might": T("Mithril Forged Swords"), "Commanding Presence": BI.crown, "Second Wind": (BI.heart, "leaf"), "Battle-Hardened": BI.helm,
     "Swift Strider": (boot, "bolt"), "Legend of Azeroth": BI.cup, "Portal Adept": T("Portal Networks"), "Portal Attunement": (T("Portal Networks"), "star"),
     "Raid Veteran": (BI.helm, "star"), "Shadowmeld": BI.moon, "Keen Eyes": T("Focused Arcana"), "Flanker": T("Animal War Training"),
