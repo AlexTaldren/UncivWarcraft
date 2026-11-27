@@ -131,7 +131,7 @@ TROPHY_RESOURCE = {"name": TROPHY, "resourceType": "Strategic",
                                            "Deathwing. Earned by the civilization whose unit lands the killing blow. "
                                            "Collect %d to win a Raid victory." % RAID_TARGET)}
 
-# unit-trigger rewards go on every military unit (Unciv ignores unit triggers in GlobalUniques)
+# unit-trigger rewards apply to every unit through GlobalUniques "unitUniques" (Unciv ignores unit triggers in the plain "uniques")
 KILL_REWARDS = [
     "Instantly gain [1] [%s] <upon defeating a [%s] unit> <hidden from users>" % (TROPHY, BOSS_TAG),
     "Gain [150] [Gold] <upon defeating a [%s] unit> <hidden from users>" % BOSS_TAG,
@@ -550,6 +550,12 @@ def write_icons(images_dir):
     return n
 
 
+def add_unit_uniques(files, uniques):
+    """Uniques every unit has: GlobalUniques.unitUniques, parsed once into each unit's rules (verified in 5.0.3)."""
+    g = files["GlobalUniques"]
+    g["unitUniques"] = g.get("unitUniques", []) + [q for q in uniques if q not in g.get("unitUniques", [])]
+
+
 # ====================================================================== apply
 def apply(files, majors):
     by = lambda key: {x["name"]: x for x in files[key]}
@@ -558,9 +564,8 @@ def apply(files, majors):
     files["Units"] += boss_units()
     files["TileResources"].append(dict(TROPHY_RESOURCE))
     files["UnitPromotions"].append(dict(RAID_VETERAN))
-    for u in files["Units"]:
-        if u.get("strength") and u.get("unitType") != BOSS_TAG:
-            u["uniques"] = u.get("uniques", []) + KILL_REWARDS
+    # Nov 2026: one shared copy in GlobalUniques.unitUniques instead of a copy on all 590 units (phone memory)
+    add_unit_uniques(files, [q.replace(" <hidden from users>", " <for [non-[%s]] units> <hidden from users>" % BOSS_TAG) for q in KILL_REWARDS])
     files["VictoryTypes"] += copy.deepcopy(VICTORIES)
     raid_events, raid_triggers = boss_events()
     files["Events"] += raid_events

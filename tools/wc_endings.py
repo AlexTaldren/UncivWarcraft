@@ -132,6 +132,8 @@ ENGLISH = {
 
 # ---- the generic diplomacy replies every leader shares (content pass, Oct 2026)
 ENGLISH.update({
+    # Nov 2026: spell buttons showed the whole rule ("This Unit gains the Lay on Hands status for 1 turn(s)") and covered the map
+    "[unitTriggerTarget] gains the [promotion] status for [positiveAmount] turn(s)": "[promotion]",
     "A pleasure to meet you.": "Well met.",
     "Very well.": "So be it.",
     "Farewell.": "Safe travels.",
