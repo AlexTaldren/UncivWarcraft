@@ -517,7 +517,7 @@ def apply(files, majors):
             t["uniques"] = t.get("uniques", []) + ["Grants [%s] to the first civilization to discover it" % FIRST_FINDER[t["name"]]]
     d_events, d_uniques = discovery_events()
     files["Events"] += d_events
-    import wc_depth   # Nov 2026: shared by all units through GlobalUniques.unitUniques (phone memory)
+    import wc_depth   # Nov 2026: shared by all units through the Wayfarer promotion (phone memory)
     wc_depth.add_unit_uniques(files, [q.replace(" <hidden from users>", " <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>")
                                       for q in d_uniques])
 

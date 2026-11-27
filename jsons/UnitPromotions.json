@@ -3158,5 +3158,31 @@
         "text": "Feral Leap is recharging."
       }
     ]
+  },
+  {
+    "name": "Wayfarer",
+    "unitTypes": [],
+    "uniques": [
+      "Instantly gain [1] [Raid Trophy] <upon defeating a [Raid Boss] unit> <for [non-[Raid Boss]] units> <hidden from users>",
+      "Gain [150] [Gold] <upon defeating a [Raid Boss] unit> <for [non-[Raid Boss]] units> <hidden from users>",
+      "[This Unit] gains the [Raid Veteran] promotion <upon defeating a [Raid Boss] unit> <for [non-[Raid Boss]] units> <hidden from users>",
+      "Triggers a [The Molten Depths] event <upon discovering a [Blackrock Mountain] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Temple of Atal'Hakkar] event <upon discovering a [Sunken Temple] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Dark Portal] event <upon discovering a [The Dark Portal] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Tomb of Sargeras] event <upon discovering a [Tomb of Sargeras] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Peak of Serenity] event <upon discovering a [Mount Neverest] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Bones of Galakrond] event <upon discovering a [Galakrond's Rest] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [Nordrassil] event <upon discovering a [Mount Hyjal] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Crater's Secrets] event <upon discovering a [Un'Goro Crater] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Nexus] event <upon discovering a [The Nexus] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Lifeblood Pillar] event <upon discovering a [The Lifeblood Pillar] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [Whispers Beneath the Sands] event <upon discovering a [Lost City of the Tol'vir] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>",
+      "Triggers a [The Maelstrom] event <upon discovering a [The Maelstrom] tile> <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>"
+    ],
+    "civilopediaText": [
+      {
+        "text": "Every unit carries this. It lets the unit uncover the lore of the great landmarks it finds, and earn a Raid Trophy, gold and the Raid Veteran promotion for slaying a raid boss."
+      }
+    ]
   }
 ]
