@@ -517,9 +517,9 @@ def apply(files, majors):
             t["uniques"] = t.get("uniques", []) + ["Grants [%s] to the first civilization to discover it" % FIRST_FINDER[t["name"]]]
     d_events, d_uniques = discovery_events()
     files["Events"] += d_events
-    for u in files["Units"]:
-        if u.get("unitType") != "Raid Boss" and u.get("uniqueTo") != "Barbarians" and u["name"] not in ("Felguard", "Infernal"):
-            u["uniques"] = u.get("uniques", []) + d_uniques
+    import wc_depth   # Nov 2026: shared by all units through GlobalUniques.unitUniques (phone memory)
+    wc_depth.add_unit_uniques(files, [q.replace(" <hidden from users>", " <for [{non-[Raid Boss]} {non-[Barbarian]}] units> <hidden from users>")
+                                      for q in d_uniques])
 
     # 4. politics
     files["Events"] += politics_events()
