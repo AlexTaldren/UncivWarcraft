@@ -2281,14 +2281,14 @@
         "text": "Human troops are the yardstick the others are measured against: balanced, with no great weakness."
       },
       {
-        "text": "Upgrades from Scout. Upgrades to SI:7 Agent."
+        "text": "Upgrades from Scout. Upgrades to Stormwind Spy."
       }
     ],
     "obsoleteTech": "Inscription",
-    "upgradesTo": "SI:7 Agent"
+    "upgradesTo": "Stormwind Spy"
   },
   {
-    "name": "SI:7 Agent",
+    "name": "Stormwind Spy",
     "unitType": "Scout",
     "movement": 2,
     "strength": 22,
@@ -2305,7 +2305,7 @@
     "attackSound": "nonmetalhit",
     "civilopediaText": [
       {
-        "text": "Stormwind's intelligence service works where armies cannot go."
+        "text": "An agent of SI:7, Stormwind's intelligence service, working where armies cannot go."
       },
       {
         "text": "Scouts and ambushers of the late game, fielded by the Humans. Fast and far-sighted, it finds the enemy first and strikes where he is weak."
@@ -3399,7 +3399,7 @@
       }
     ],
     "uniqueTo": "Dwarves",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Crossbow Dwarf",
@@ -4245,7 +4245,7 @@
       }
     ],
     "uniqueTo": "Dark Iron Dwarves",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Dark Iron Rifleman",
@@ -5015,7 +5015,7 @@
       }
     ],
     "uniqueTo": "Gnomes",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Slingshot Tinker",
@@ -5873,7 +5873,7 @@
       }
     ],
     "uniqueTo": "Night Elves",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Moon Archer",
@@ -6963,7 +6963,7 @@
       }
     ],
     "uniqueTo": "High Elves",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Elven Archer",
@@ -7894,7 +7894,7 @@
       }
     ],
     "uniqueTo": "Draenei",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Crossbow Defender",
@@ -8774,7 +8774,7 @@
       }
     ],
     "uniqueTo": "Worgen",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Gilnean Hunter",
@@ -9486,7 +9486,7 @@
       }
     ],
     "uniqueTo": "Kul Tirans",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Harpooner",
@@ -10217,7 +10217,7 @@
       }
     ],
     "uniqueTo": "Orcs",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Spear Thrower",
@@ -11342,7 +11342,7 @@
       }
     ],
     "uniqueTo": "Tauren",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Spear Hunter",
@@ -12148,7 +12148,7 @@
       }
     ],
     "uniqueTo": "Highmountain Tauren",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Highmountain Hunter",
@@ -12845,7 +12845,7 @@
       }
     ],
     "uniqueTo": "Trolls",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Headhunter",
@@ -13617,7 +13617,7 @@
       }
     ],
     "uniqueTo": "Zandalari Trolls",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Rastari Marksman",
@@ -14387,7 +14387,7 @@
       }
     ],
     "uniqueTo": "Blood Elves",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Blood Elf Ranger",
@@ -15146,7 +15146,7 @@
       }
     ],
     "uniqueTo": "Nightborne",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Duskwatch Archer",
@@ -15976,7 +15976,7 @@
       }
     ],
     "uniqueTo": "Forsaken",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Skeletal Archer",
@@ -16873,7 +16873,7 @@
       }
     ],
     "uniqueTo": "Goblins",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Dynamite Tosser",
@@ -17778,7 +17778,7 @@
       }
     ],
     "uniqueTo": "Pandaren",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Bamboo Archer",
@@ -18733,7 +18733,7 @@
       }
     ],
     "uniqueTo": "Scourge",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Crypt Fiend",
@@ -19564,7 +19564,7 @@
       }
     ],
     "uniqueTo": "Naga",
-    "replaces": "SI:7 Agent"
+    "replaces": "Stormwind Spy"
   },
   {
     "name": "Trident Thrower",

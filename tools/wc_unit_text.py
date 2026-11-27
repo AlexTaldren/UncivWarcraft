@@ -44,7 +44,7 @@ TRAIT = {
 }
 LORE = {
     "Royal Guard": "Hand-picked veterans who stand watch over kings.", "Champion": "Knights' sergeants and tournament winners, the best foot soldiers a kingdom can field.",
-    "SI:7 Agent": "Stormwind's intelligence service works where armies cannot go.", "Conjurer": "The first human mages, self-taught and dangerous to stand near.",
+    "Stormwind Spy": "An agent of SI:7, Stormwind's intelligence service, working where armies cannot go.", "Conjurer": "The first human mages, self-taught and dangerous to stand near.",
     "Kor'kron Guard": "The Warchief's own guard, chosen for size, skill and loyalty.", "Blademaster": "Swordsmen of the Burning Blade who strike from nowhere and vanish again.",
     "Axe Thrower": "A thrown axe needs no bowstring and no arrow, only an arm.", "Raider": "Wolf riders who burn farms and are gone before the garrison wakes.",
     "Far Seer": "Elder shamans who read the winds and speak for the spirits.", "Necrolyte": "Early orcish warlocks who dealt in death long before the Horde had a name for it.",

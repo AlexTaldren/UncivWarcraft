@@ -42490,2380 +42490,2422 @@ TileSets/AbsoluteUnits/Units/Runecaster-Dwarves
   orig: 190, 162
   offset: 0, 0
   index: -1
-TileSets/AbsoluteUnits/Units/SI:7 Agent
-  rotate: false
-  xy: 577, 1313
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/SI:7 Agent-Humans
-  rotate: false
-  xy: 577, 1313
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/SI:7 Agent-1
-  rotate: false
-  xy: 769, 1477
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/SI:7 Agent-Humans-1
-  rotate: false
-  xy: 769, 1477
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/SI:7 Agent-2
-  rotate: false
-  xy: 961, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/SI:7 Agent-Humans-2
-  rotate: false
-  xy: 961, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
 TileSets/AbsoluteUnits/Units/Scourge Dreadnought
   rotate: false
-  xy: 1153, 1805
+  xy: 577, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scourge Dreadnought-Scourge
   rotate: false
-  xy: 1153, 1805
+  xy: 577, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scourge Dreadnought-2
   rotate: false
-  xy: 1, 657
+  xy: 769, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scourge Dreadnought-Scourge-2
   rotate: false
-  xy: 1, 657
+  xy: 769, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout
   rotate: false
-  xy: 193, 821
+  xy: 961, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Humans
   rotate: false
-  xy: 193, 821
+  xy: 961, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-1
   rotate: false
-  xy: 385, 985
+  xy: 1153, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Humans-1
   rotate: false
-  xy: 385, 985
+  xy: 1153, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-2
   rotate: false
-  xy: 577, 1149
+  xy: 1, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Humans-2
   rotate: false
-  xy: 577, 1149
+  xy: 1, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Dark Iron Dwarves
   rotate: false
-  xy: 769, 1313
+  xy: 193, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tunneler
   rotate: false
-  xy: 769, 1313
+  xy: 193, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tunneler-Dark Iron Dwarves
   rotate: false
-  xy: 769, 1313
+  xy: 193, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Draenei
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wayfinder
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wayfinder-Draenei
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Draenei-1
   rotate: false
-  xy: 1153, 1641
+  xy: 577, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wayfinder-1
   rotate: false
-  xy: 1153, 1641
+  xy: 577, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wayfinder-Draenei-1
   rotate: false
-  xy: 1153, 1641
+  xy: 577, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Gnomes
   rotate: false
-  xy: 1345, 1805
+  xy: 769, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Surveyor
   rotate: false
-  xy: 1345, 1805
+  xy: 769, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Surveyor-Gnomes
   rotate: false
-  xy: 1345, 1805
+  xy: 769, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Gnomes-1
   rotate: false
-  xy: 1, 493
+  xy: 961, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Surveyor-1
   rotate: false
-  xy: 1, 493
+  xy: 961, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Surveyor-Gnomes-1
   rotate: false
-  xy: 1, 493
+  xy: 961, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Gnomes-2
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Surveyor-2
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Surveyor-Gnomes-2
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Highmountain Tauren
   rotate: false
-  xy: 385, 821
+  xy: 1345, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tracker
   rotate: false
-  xy: 385, 821
+  xy: 1345, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tracker-Highmountain Tauren
   rotate: false
-  xy: 385, 821
+  xy: 1345, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Highmountain Tauren-1
   rotate: false
-  xy: 577, 985
+  xy: 1, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tracker-1
   rotate: false
-  xy: 577, 985
+  xy: 1, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tracker-Highmountain Tauren-1
   rotate: false
-  xy: 577, 985
+  xy: 1, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Night Elves
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowmeld Scout
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowmeld Scout-Night Elves
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Orcs
   rotate: false
-  xy: 961, 1313
+  xy: 385, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Orcs-1
   rotate: false
-  xy: 1153, 1477
+  xy: 577, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Orcs-2
   rotate: false
-  xy: 1345, 1641
+  xy: 769, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Scourge
   rotate: false
-  xy: 1537, 1805
+  xy: 961, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shade
   rotate: false
-  xy: 1537, 1805
+  xy: 961, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shade-Scourge
   rotate: false
-  xy: 1537, 1805
+  xy: 961, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Scourge-1
   rotate: false
-  xy: 1, 329
+  xy: 1153, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shade-1
   rotate: false
-  xy: 1, 329
+  xy: 1153, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shade-Scourge-1
   rotate: false
-  xy: 1, 329
+  xy: 1153, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Scout-Scourge-2
   rotate: false
-  xy: 193, 493
+  xy: 1345, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shade-2
   rotate: false
-  xy: 193, 493
+  xy: 1345, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shade-Scourge-2
   rotate: false
-  xy: 193, 493
+  xy: 1345, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Giant
   rotate: false
-  xy: 385, 657
+  xy: 1537, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Giant-Naga
   rotate: false
-  xy: 385, 657
+  xy: 1537, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Giant-1
   rotate: false
-  xy: 577, 821
+  xy: 1, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Giant-Naga-1
   rotate: false
-  xy: 577, 821
+  xy: 1, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Giant-2
   rotate: false
-  xy: 769, 985
+  xy: 193, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Giant-Naga-2
   rotate: false
-  xy: 769, 985
+  xy: 193, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Serpent Rider
   rotate: false
-  xy: 961, 1149
+  xy: 385, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Serpent Rider-Naga
   rotate: false
-  xy: 961, 1149
+  xy: 385, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/War Rider-Naga
   rotate: false
-  xy: 961, 1149
+  xy: 385, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Serpent Rider-1
   rotate: false
-  xy: 1153, 1313
+  xy: 577, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Serpent Rider-Naga-1
   rotate: false
-  xy: 1153, 1313
+  xy: 577, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/War Rider-Naga-1
   rotate: false
-  xy: 1153, 1313
+  xy: 577, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Witch
   rotate: false
-  xy: 1345, 1477
+  xy: 769, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Witch-Naga
   rotate: false
-  xy: 1345, 1477
+  xy: 769, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Witch-1
   rotate: false
-  xy: 1537, 1641
+  xy: 961, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Witch-Naga-1
   rotate: false
-  xy: 1537, 1641
+  xy: 961, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Witch-2
   rotate: false
-  xy: 1729, 1805
+  xy: 1153, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sea Witch-Naga-2
   rotate: false
-  xy: 1729, 1805
+  xy: 1153, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seacaller
   rotate: false
-  xy: 1, 165
+  xy: 1345, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seacaller-Kul Tirans
   rotate: false
-  xy: 1, 165
+  xy: 1345, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seacaller-2
   rotate: false
-  xy: 193, 329
+  xy: 1537, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seacaller-Kul Tirans-2
   rotate: false
-  xy: 193, 329
+  xy: 1537, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Dark Iron Dwarves
   rotate: false
-  xy: 385, 493
+  xy: 1729, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Dark Iron Dwarves-1
   rotate: false
-  xy: 577, 657
+  xy: 1, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Dwarves
   rotate: false
-  xy: 769, 821
+  xy: 193, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Dwarves-1
   rotate: false
-  xy: 961, 985
+  xy: 385, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Highmountain Tauren
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Highmountain Tauren-1
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Kul Tirans
   rotate: false
-  xy: 1537, 1477
+  xy: 961, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Kul Tirans-1
   rotate: false
-  xy: 1729, 1641
+  xy: 1153, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Pandaren
   rotate: false
-  xy: 1, 1
+  xy: 1345, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Seer-Pandaren-1
   rotate: false
-  xy: 193, 165
+  xy: 1537, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel-Night Elves
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Swordsman-Night Elves
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel Stalker
   rotate: false
-  xy: 577, 493
+  xy: 1, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel Stalker-Night Elves
   rotate: false
-  xy: 577, 493
+  xy: 1, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel-1
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel-Night Elves-1
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Swordsman-Night Elves-1
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentinel-Night Elves-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellblade-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellblade-Nightborne-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Swordsman-Night Elves-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Swordsman-Nightborne-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentry
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentry-Dark Iron Dwarves
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Dark Iron Dwarves
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentry-1
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentry-Dark Iron Dwarves-1
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-1
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-Dwarves-1
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Dark Iron Dwarves-1
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Dwarves-1
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentry-2
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sentry-Dark Iron Dwarves-2
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-2
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-Dwarves-2
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Dark Iron Dwarves-2
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Dwarves-2
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of Tribes
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of the Dark Portal
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of the Lich King
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of Tribes-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of the Dark Portal-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of the Lich King-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of Tribes-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of the Dark Portal-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of the Lich King-1
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of Tribes-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of the Dark Portal-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Blood Elves-Age of the Lich King-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of Tribes-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of the Dark Portal-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of the Lich King-2
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of Tribes
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of the Dark Portal
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of the Lich King
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of Tribes-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of the Dark Portal-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of the Lich King-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of Tribes-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of the Dark Portal-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of the Lich King-1
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of Tribes-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of the Dark Portal-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dark Iron Dwarves-Age of the Lich King-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of Tribes-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of the Dark Portal-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of the Lich King-2
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of Tribes
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of the Dark Portal
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of the Lich King
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of Tribes-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of the Dark Portal-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of the Lich King-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of Tribes-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of the Dark Portal-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of the Lich King-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of Tribes-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of the Dark Portal-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of the Lich King-1
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-2
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of Tribes-2
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of the Dark Portal-2
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Draenei-Age of the Lich King-2
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of Tribes
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of the Dark Portal
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Dwarves-Age of the Lich King
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of Tribes
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of the Dark Portal
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of the Lich King
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of Tribes-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of the Dark Portal-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of the Lich King-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-2
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of Tribes-2
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of the Dark Portal-2
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Forsaken-Age of the Lich King-2
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of Tribes
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of the Dark Portal
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of the Lich King
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-1
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of Tribes-1
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of the Dark Portal-1
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of the Lich King-1
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of Tribes-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Gnomes-Age of the Lich King-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of Tribes
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of the Dark Portal
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of the Lich King
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of Tribes-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of the Dark Portal-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of the Lich King-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of Tribes-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of the Dark Portal-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Goblins-Age of the Lich King-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of Tribes
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of the Dark Portal
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-High Elves-Age of the Lich King
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of Tribes
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of the Dark Portal
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of the Lich King
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of Tribes-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of the Dark Portal-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of the Lich King-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of Tribes-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of the Dark Portal-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of the Lich King-1
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of Tribes-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Highmountain Tauren-Age of the Lich King-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of Tribes-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of the Lich King-2
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of Tribes
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of the Dark Portal
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of the Lich King
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-1
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of Tribes-1
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of the Dark Portal-1
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of the Lich King-1
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-2
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of Tribes-2
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of the Dark Portal-2
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Humans-Age of the Lich King-2
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of Tribes
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of the Dark Portal
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of the Lich King
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of Tribes-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of the Dark Portal-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of the Lich King-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of Tribes-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Dark Portal-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Lich King-1
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-2
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of Tribes-2
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Kul Tirans-Age of the Lich King-2
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of Tribes
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of the Dark Portal
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of the Lich King
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-1
   rotate: false
-  xy: 1729, 821
+  xy: 1153, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of Tribes-1
   rotate: false
-  xy: 1729, 821
+  xy: 1153, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of the Dark Portal-1
   rotate: false
-  xy: 1729, 821
+  xy: 1153, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of the Lich King-1
   rotate: false
-  xy: 1729, 821
+  xy: 1153, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-2
   rotate: false
-  xy: 961, 1
+  xy: 1345, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of Tribes-2
   rotate: false
-  xy: 961, 1
+  xy: 1345, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of the Dark Portal-2
   rotate: false
-  xy: 961, 1
+  xy: 1345, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Naga-Age of the Lich King-2
   rotate: false
-  xy: 961, 1
+  xy: 1345, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves
   rotate: false
-  xy: 1153, 165
+  xy: 1537, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of Tribes
   rotate: false
-  xy: 1153, 165
+  xy: 1537, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of the Dark Portal
   rotate: false
-  xy: 1153, 165
+  xy: 1537, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of the Lich King
   rotate: false
-  xy: 1153, 165
+  xy: 1537, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of Tribes-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Night Elves-Age of the Lich King-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of Tribes-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of the Lich King-2
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne
   rotate: false
-  xy: 1537, 493
+  xy: 961, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of Tribes
   rotate: false
-  xy: 1537, 493
+  xy: 961, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of the Dark Portal
   rotate: false
-  xy: 1537, 493
+  xy: 961, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Nightborne-Age of the Lich King
   rotate: false
-  xy: 1537, 493
+  xy: 961, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs
   rotate: false
-  xy: 1729, 657
+  xy: 1153, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of Tribes
   rotate: false
-  xy: 1729, 657
+  xy: 1153, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of the Dark Portal
   rotate: false
-  xy: 1729, 657
+  xy: 1153, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of the Lich King
   rotate: false
-  xy: 1729, 657
+  xy: 1153, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-1
   rotate: false
-  xy: 1153, 1
+  xy: 1345, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of Tribes-1
   rotate: false
-  xy: 1153, 1
+  xy: 1345, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of the Dark Portal-1
   rotate: false
-  xy: 1153, 1
+  xy: 1345, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of the Lich King-1
   rotate: false
-  xy: 1153, 1
+  xy: 1345, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-2
   rotate: false
-  xy: 1345, 165
+  xy: 1537, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of Tribes-2
   rotate: false
-  xy: 1345, 165
+  xy: 1537, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 165
+  xy: 1537, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Orcs-Age of the Lich King-2
   rotate: false
-  xy: 1345, 165
+  xy: 1537, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of Tribes
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of the Dark Portal
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of the Lich King
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-1
   rotate: false
-  xy: 1729, 493
+  xy: 1153, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of Tribes-1
   rotate: false
-  xy: 1729, 493
+  xy: 1153, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of the Dark Portal-1
   rotate: false
-  xy: 1729, 493
+  xy: 1153, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of the Lich King-1
   rotate: false
-  xy: 1729, 493
+  xy: 1153, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-2
   rotate: false
-  xy: 1345, 1
+  xy: 1345, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of Tribes-2
   rotate: false
-  xy: 1345, 1
+  xy: 1345, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of the Dark Portal-2
   rotate: false
-  xy: 1345, 1
+  xy: 1345, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Pandaren-Age of the Lich King-2
   rotate: false
-  xy: 1345, 1
+  xy: 1345, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge
   rotate: false
-  xy: 1537, 165
+  xy: 1537, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of Tribes
   rotate: false
-  xy: 1537, 165
+  xy: 1537, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of the Dark Portal
   rotate: false
-  xy: 1537, 165
+  xy: 1537, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of the Lich King
   rotate: false
-  xy: 1537, 165
+  xy: 1537, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-1
   rotate: false
-  xy: 1729, 329
+  xy: 1729, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of Tribes-1
   rotate: false
-  xy: 1729, 329
+  xy: 1729, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of the Dark Portal-1
   rotate: false
-  xy: 1729, 329
+  xy: 1729, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of the Lich King-1
   rotate: false
-  xy: 1729, 329
+  xy: 1729, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-2
   rotate: false
-  xy: 1537, 1
+  xy: 1345, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of Tribes-2
   rotate: false
-  xy: 1537, 1
+  xy: 1345, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of the Dark Portal-2
   rotate: false
-  xy: 1537, 1
+  xy: 1345, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Scourge-Age of the Lich King-2
   rotate: false
-  xy: 1537, 1
+  xy: 1345, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren
   rotate: false
-  xy: 1729, 165
+  xy: 1537, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of Tribes
   rotate: false
-  xy: 1729, 165
+  xy: 1537, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of the Dark Portal
   rotate: false
-  xy: 1729, 165
+  xy: 1537, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Tauren-Age of the Lich King
   rotate: false
-  xy: 1729, 165
+  xy: 1537, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Trolls
   rotate: false
-  xy: 1729, 1
+  xy: 1729, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of Tribes
   rotate: false
-  xy: 1729, 1
+  xy: 1729, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Dark Portal
   rotate: false
-  xy: 1729, 1
+  xy: 1729, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Lich King
+  rotate: false
+  xy: 1729, 329
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-1
+  rotate: false
+  xy: 1537, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of Tribes-1
+  rotate: false
+  xy: 1537, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Dark Portal-1
+  rotate: false
+  xy: 1537, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Lich King-1
+  rotate: false
+  xy: 1537, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-2
+  rotate: false
+  xy: 1729, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of Tribes-2
+  rotate: false
+  xy: 1729, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Dark Portal-2
+  rotate: false
+  xy: 1729, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Lich King-2
+  rotate: false
+  xy: 1729, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Worgen
+  rotate: false
+  xy: 1729, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of Tribes
+  rotate: false
+  xy: 1729, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Dark Portal
+  rotate: false
+  xy: 1729, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Lich King
   rotate: false
   xy: 1729, 1
   size: 190, 162
@@ -44876,1386 +44918,1323 @@ size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/AbsoluteUnits/Units/Settler-Trolls-1
-  rotate: false
-  xy: 1, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of Tribes-1
-  rotate: false
-  xy: 1, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Dark Portal-1
-  rotate: false
-  xy: 1, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Lich King-1
-  rotate: false
-  xy: 1, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-2
-  rotate: false
-  xy: 1, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of Tribes-2
-  rotate: false
-  xy: 1, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Dark Portal-2
-  rotate: false
-  xy: 1, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Trolls-Age of the Lich King-2
-  rotate: false
-  xy: 1, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Worgen
-  rotate: false
-  xy: 193, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of Tribes
-  rotate: false
-  xy: 193, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Dark Portal
-  rotate: false
-  xy: 193, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Lich King
-  rotate: false
-  xy: 193, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-2
   rotate: false
-  xy: 1, 1477
+  xy: 1, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of Tribes-2
   rotate: false
-  xy: 1, 1477
+  xy: 1, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Dark Portal-2
   rotate: false
-  xy: 1, 1477
+  xy: 1, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Worgen-Age of the Lich King-2
   rotate: false
-  xy: 1, 1477
+  xy: 1, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls
   rotate: false
-  xy: 193, 1641
+  xy: 1, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of Tribes
   rotate: false
-  xy: 193, 1641
+  xy: 1, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of the Dark Portal
   rotate: false
-  xy: 193, 1641
+  xy: 1, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of the Lich King
   rotate: false
-  xy: 193, 1641
+  xy: 1, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-1
   rotate: false
-  xy: 385, 1805
+  xy: 193, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of Tribes-1
   rotate: false
-  xy: 385, 1805
+  xy: 193, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of the Dark Portal-1
   rotate: false
-  xy: 385, 1805
+  xy: 193, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of the Lich King-1
   rotate: false
-  xy: 385, 1805
+  xy: 193, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-2
   rotate: false
-  xy: 1, 1313
+  xy: 1, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of Tribes-2
   rotate: false
-  xy: 1, 1313
+  xy: 1, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of the Dark Portal-2
   rotate: false
-  xy: 1, 1313
+  xy: 1, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Settler-Zandalari Trolls-Age of the Lich King-2
   rotate: false
-  xy: 1, 1313
+  xy: 1, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter
   rotate: false
-  xy: 193, 1477
+  xy: 193, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-Trolls
   rotate: false
-  xy: 193, 1477
+  xy: 193, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-1
   rotate: false
-  xy: 385, 1641
+  xy: 385, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-Trolls-1
   rotate: false
-  xy: 385, 1641
+  xy: 385, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-2
   rotate: false
-  xy: 577, 1805
+  xy: 1, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-Trolls-2
   rotate: false
-  xy: 577, 1805
+  xy: 1, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-Zandalari Trolls
   rotate: false
-  xy: 1, 1149
+  xy: 193, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Hunter-Zandalari Trolls-1
   rotate: false
-  xy: 193, 1313
+  xy: 385, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Stalker
   rotate: false
-  xy: 385, 1477
+  xy: 577, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Stalker-Trolls
   rotate: false
-  xy: 385, 1477
+  xy: 577, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Stalker-2
   rotate: false
-  xy: 577, 1641
+  xy: 1, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Stalker-Trolls-2
   rotate: false
-  xy: 577, 1641
+  xy: 1, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Stalker-Zandalari Trolls
   rotate: false
-  xy: 769, 1805
+  xy: 193, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadow Stalker-Zandalari Trolls-2
   rotate: false
-  xy: 1, 985
+  xy: 385, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowblade
   rotate: false
-  xy: 193, 1149
+  xy: 577, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowblade-Nightborne
   rotate: false
-  xy: 193, 1149
+  xy: 577, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowforge Assassin
   rotate: false
-  xy: 385, 1313
+  xy: 769, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowforge Assassin-Dark Iron Dwarves
   rotate: false
-  xy: 385, 1313
+  xy: 769, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowleaf Assassin
   rotate: false
-  xy: 577, 1477
+  xy: 1, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shadowleaf Assassin-Night Elves
   rotate: false
-  xy: 577, 1477
+  xy: 1, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shal'dorei Mender
   rotate: false
-  xy: 769, 1641
+  xy: 193, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shal'dorei Mender-Nightborne
   rotate: false
-  xy: 769, 1641
+  xy: 193, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Dark Iron Dwarves
   rotate: false
-  xy: 961, 1805
+  xy: 385, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Dark Iron Dwarves-1
   rotate: false
-  xy: 1, 821
+  xy: 577, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Dwarves
   rotate: false
-  xy: 193, 985
+  xy: 769, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Dwarves-1
   rotate: false
-  xy: 385, 1149
+  xy: 961, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Highmountain Tauren
   rotate: false
-  xy: 577, 1313
+  xy: 1, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Highmountain Tauren-1
   rotate: false
-  xy: 769, 1477
+  xy: 193, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Kul Tirans
   rotate: false
-  xy: 961, 1641
+  xy: 385, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Kul Tirans-1
   rotate: false
-  xy: 1153, 1805
+  xy: 577, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Pandaren
   rotate: false
-  xy: 1, 657
+  xy: 769, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shaman-Pandaren-1
   rotate: false
-  xy: 193, 821
+  xy: 961, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer
   rotate: false
-  xy: 385, 985
+  xy: 1153, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-Dwarves
   rotate: false
-  xy: 385, 985
+  xy: 1153, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Dwarves
   rotate: false
-  xy: 385, 985
+  xy: 1153, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-Draenei
   rotate: false
-  xy: 577, 1149
+  xy: 1, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Draenei
   rotate: false
-  xy: 577, 1149
+  xy: 1, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Shieldbearer-Draenei-1
   rotate: false
-  xy: 769, 1313
+  xy: 193, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Draenei-1
   rotate: false
-  xy: 769, 1313
+  xy: 193, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siege Engine
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siege Engine-Dwarves
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siege Engine-Humans
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siege Engine-High Elves
   rotate: false
-  xy: 1153, 1641
+  xy: 577, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Blood Elves
   rotate: false
-  xy: 1345, 1805
+  xy: 769, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Blood Elves-1
   rotate: false
-  xy: 1, 493
+  xy: 961, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Blood Elves-2
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-High Elves-2
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Dark Iron Dwarves
   rotate: false
-  xy: 385, 821
+  xy: 1345, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Dark Iron Dwarves-1
   rotate: false
-  xy: 577, 985
+  xy: 1, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Dwarves-1
   rotate: false
-  xy: 577, 985
+  xy: 1, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Dark Iron Dwarves-2
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Dwarves-2
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Draenei
   rotate: false
-  xy: 961, 1313
+  xy: 385, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Draenei-1
   rotate: false
-  xy: 1153, 1477
+  xy: 577, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Draenei-2
   rotate: false
-  xy: 1345, 1641
+  xy: 769, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Dwarves
   rotate: false
-  xy: 1537, 1805
+  xy: 961, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Forsaken
   rotate: false
-  xy: 1, 329
+  xy: 1153, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Forsaken-1
   rotate: false
-  xy: 193, 493
+  xy: 1345, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Forsaken-2
   rotate: false
-  xy: 385, 657
+  xy: 1537, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Gnomes
   rotate: false
-  xy: 577, 821
+  xy: 1, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Gnomes-1
   rotate: false
-  xy: 769, 985
+  xy: 193, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Gnomes-2
   rotate: false
-  xy: 961, 1149
+  xy: 385, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Goblins
   rotate: false
-  xy: 1153, 1313
+  xy: 577, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Goblins-1
   rotate: false
-  xy: 1345, 1477
+  xy: 769, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Goblins-2
   rotate: false
-  xy: 1537, 1641
+  xy: 961, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-High Elves
   rotate: false
-  xy: 1729, 1805
+  xy: 1153, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-High Elves-1
   rotate: false
-  xy: 1, 165
+  xy: 1345, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Highmountain Tauren
   rotate: false
-  xy: 193, 329
+  xy: 1537, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Highmountain Tauren-1
   rotate: false
-  xy: 385, 493
+  xy: 1729, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Tauren-1
   rotate: false
-  xy: 385, 493
+  xy: 1729, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Highmountain Tauren-2
   rotate: false
-  xy: 577, 657
+  xy: 1, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Tauren-2
   rotate: false
-  xy: 577, 657
+  xy: 1, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Humans
   rotate: false
-  xy: 769, 821
+  xy: 193, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Humans-1
   rotate: false
-  xy: 961, 985
+  xy: 385, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Humans-2
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Kul Tirans
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Kul Tirans-1
   rotate: false
-  xy: 1537, 1477
+  xy: 961, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Kul Tirans-2
   rotate: false
-  xy: 1729, 1641
+  xy: 1153, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Worgen-2
   rotate: false
-  xy: 1729, 1641
+  xy: 1153, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Naga
   rotate: false
-  xy: 1, 1
+  xy: 1345, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Naga-1
   rotate: false
-  xy: 193, 165
+  xy: 1537, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Naga-2
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Night Elves
   rotate: false
-  xy: 577, 493
+  xy: 1, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Night Elves-1
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Nightborne-1
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Night Elves-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Nightborne-2
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Nightborne
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Orcs
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Orcs-1
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Orcs-2
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Pandaren
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Pandaren-1
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Pandaren-2
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Scourge
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Scourge-1
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Scourge-2
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Tauren
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Trolls
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Trolls-1
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Trolls-2
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Worgen
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Worgen-1
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Zandalari Trolls
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Zandalari Trolls-1
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siegebreaker-Zandalari Trolls-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Champion
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Champion-High Elves
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vanquisher-High Elves
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Champion-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Champion-High Elves-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vanquisher-Blood Elves-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vanquisher-High Elves-1
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Champion-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Champion-High Elves-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vanquisher-Blood Elves-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Vanquisher-High Elves-2
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Hippogryph
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Hippogryph-High Elves
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Hippogryph-2
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Hippogryph-High Elves-2
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Warship
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Warship-High Elves
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sunreaver Warship
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sunreaver Warship-Blood Elves
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Warship-1
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Warship-High Elves-1
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sunreaver Warship-1
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sunreaver Warship-Blood Elves-1
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Warship-2
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Silver Covenant Warship-High Elves-2
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sunreaver Warship-2
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sunreaver Warship-Blood Elves-2
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siren
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siren-Naga
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siren-1
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siren-Naga-1
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siren-2
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Siren-Naga-2
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skeletal Guard
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skeletal Guard-Scourge
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Scourge
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skeletal Guard-1
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skeletal Guard-Scourge-1
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Scourge-1
   rotate: false
-  xy: 1345, 493
+  xy: 769, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skeletal Guard-2
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skeletal Guard-Scourge-2
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Scourge-2
   rotate: false
-  xy: 1537, 657
+  xy: 961, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Blood Elves
   rotate: false
-  xy: 1729, 821
+  xy: 1153, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Blood Elves-1
   rotate: false
-  xy: 961, 1
+  xy: 1345, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-High Elves-1
   rotate: false
-  xy: 961, 1
+  xy: 1345, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Blood Elves-2
   rotate: false
-  xy: 1153, 165
+  xy: 1537, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-High Elves-2
   rotate: false
-  xy: 1153, 165
+  xy: 1537, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Dark Iron Dwarves
   rotate: false
-  xy: 1345, 329
+  xy: 1729, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Dark Iron Dwarves-1
   rotate: false
-  xy: 1537, 493
+  xy: 961, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Dwarves-1
   rotate: false
-  xy: 1537, 493
+  xy: 961, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Dark Iron Dwarves-2
   rotate: false
-  xy: 1729, 657
+  xy: 1153, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Dwarves-2
   rotate: false
-  xy: 1729, 657
+  xy: 1153, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Draenei
   rotate: false
-  xy: 1153, 1
+  xy: 1345, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Draenei-1
   rotate: false
-  xy: 1345, 165
+  xy: 1537, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Draenei-2
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Night Elves-2
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Nightborne-2
   rotate: false
-  xy: 1537, 329
+  xy: 1729, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Dwarves
   rotate: false
-  xy: 1729, 493
+  xy: 1153, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Forsaken
   rotate: false
-  xy: 1345, 1
+  xy: 1345, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Forsaken-1
   rotate: false
-  xy: 1537, 165
+  xy: 1537, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Forsaken-2
   rotate: false
-  xy: 1729, 329
+  xy: 1729, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Gnomes
   rotate: false
-  xy: 1537, 1
+  xy: 1345, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Gnomes-1
   rotate: false
-  xy: 1729, 165
+  xy: 1537, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Gnomes-2
+  rotate: false
+  xy: 1729, 329
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Skyguard-Goblins
+  rotate: false
+  xy: 1537, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Skyguard-Goblins-1
+  rotate: false
+  xy: 1729, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Skyguard-Goblins-2
   rotate: false
   xy: 1729, 1
   size: 190, 162
@@ -46268,1309 +46247,1330 @@ size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-TileSets/AbsoluteUnits/Units/Skyguard-Goblins
+TileSets/AbsoluteUnits/Units/Skyguard-High Elves
   rotate: false
   xy: 1, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
-TileSets/AbsoluteUnits/Units/Skyguard-Goblins-1
+TileSets/AbsoluteUnits/Units/Skyguard-Highmountain Tauren
   rotate: false
   xy: 1, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
-TileSets/AbsoluteUnits/Units/Skyguard-Goblins-2
+TileSets/AbsoluteUnits/Units/Skyguard-Highmountain Tauren-1
   rotate: false
   xy: 193, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
-TileSets/AbsoluteUnits/Units/Skyguard-High Elves
-  rotate: false
-  xy: 1, 1477
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Skyguard-Highmountain Tauren
-  rotate: false
-  xy: 193, 1641
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
-TileSets/AbsoluteUnits/Units/Skyguard-Highmountain Tauren-1
-  rotate: false
-  xy: 385, 1805
-  size: 190, 162
-  orig: 190, 162
-  offset: 0, 0
-  index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Tauren-1
   rotate: false
-  xy: 385, 1805
+  xy: 193, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Highmountain Tauren-2
   rotate: false
-  xy: 1, 1313
+  xy: 1, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Tauren-2
   rotate: false
-  xy: 1, 1313
+  xy: 1, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Humans
   rotate: false
-  xy: 193, 1477
+  xy: 193, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Humans-1
   rotate: false
-  xy: 385, 1641
+  xy: 385, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Humans-2
   rotate: false
-  xy: 577, 1805
+  xy: 1, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Kul Tirans
   rotate: false
-  xy: 1, 1149
+  xy: 193, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Kul Tirans-1
   rotate: false
-  xy: 193, 1313
+  xy: 385, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Worgen-1
   rotate: false
-  xy: 193, 1313
+  xy: 385, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Kul Tirans-2
   rotate: false
-  xy: 385, 1477
+  xy: 577, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Worgen-2
   rotate: false
-  xy: 385, 1477
+  xy: 577, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Naga
   rotate: false
-  xy: 577, 1641
+  xy: 1, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Naga-1
   rotate: false
-  xy: 769, 1805
+  xy: 193, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Naga-2
   rotate: false
-  xy: 1, 985
+  xy: 385, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Night Elves
   rotate: false
-  xy: 193, 1149
+  xy: 577, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Night Elves-1
   rotate: false
-  xy: 385, 1313
+  xy: 769, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Nightborne-1
   rotate: false
-  xy: 385, 1313
+  xy: 769, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Nightborne
   rotate: false
-  xy: 577, 1477
+  xy: 1, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Orcs
   rotate: false
-  xy: 769, 1641
+  xy: 193, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Orcs-1
   rotate: false
-  xy: 961, 1805
+  xy: 385, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Orcs-2
   rotate: false
-  xy: 1, 821
+  xy: 577, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Pandaren
   rotate: false
-  xy: 193, 985
+  xy: 769, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Pandaren-1
   rotate: false
-  xy: 385, 1149
+  xy: 961, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Pandaren-2
   rotate: false
-  xy: 577, 1313
+  xy: 1, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Scourge
   rotate: false
-  xy: 769, 1477
+  xy: 193, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Scourge-1
   rotate: false
-  xy: 961, 1641
+  xy: 385, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Scourge-2
   rotate: false
-  xy: 1153, 1805
+  xy: 577, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Tauren
   rotate: false
-  xy: 1, 657
+  xy: 769, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Trolls
   rotate: false
-  xy: 193, 821
+  xy: 961, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Trolls-1
   rotate: false
-  xy: 385, 985
+  xy: 1153, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Trolls-2
   rotate: false
-  xy: 577, 1149
+  xy: 1, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Worgen
   rotate: false
-  xy: 769, 1313
+  xy: 193, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Zandalari Trolls
   rotate: false
-  xy: 961, 1477
+  xy: 385, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Zandalari Trolls-1
   rotate: false
-  xy: 1153, 1641
+  xy: 577, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyguard-Zandalari Trolls-2
   rotate: false
-  xy: 1345, 1805
+  xy: 769, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyhorn Tracker
   rotate: false
-  xy: 1, 493
+  xy: 961, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Skyhorn Tracker-Highmountain Tauren
   rotate: false
-  xy: 1, 493
+  xy: 961, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Slingshot Tinker
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Slingshot Tinker-Gnomes
   rotate: false
-  xy: 193, 657
+  xy: 1153, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Slingshot Tinker-2
   rotate: false
-  xy: 385, 821
+  xy: 1345, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Slingshot Tinker-Gnomes-2
   rotate: false
-  xy: 385, 821
+  xy: 1345, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Blood Elves
   rotate: false
-  xy: 577, 985
+  xy: 1, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Blood Elves-1
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-High Elves-1
   rotate: false
-  xy: 769, 1149
+  xy: 193, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Blood Elves-2
   rotate: false
-  xy: 961, 1313
+  xy: 385, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-High Elves-2
   rotate: false
-  xy: 961, 1313
+  xy: 385, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Gnomes
   rotate: false
-  xy: 1153, 1477
+  xy: 577, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Gnomes-1
   rotate: false
-  xy: 1345, 1641
+  xy: 769, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Gnomes-2
   rotate: false
-  xy: 1537, 1805
+  xy: 961, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-High Elves
   rotate: false
-  xy: 1, 329
+  xy: 1153, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Humans
   rotate: false
-  xy: 193, 493
+  xy: 1345, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Humans-1
   rotate: false
-  xy: 385, 657
+  xy: 1537, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Humans-2
   rotate: false
-  xy: 577, 821
+  xy: 1, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Naga
   rotate: false
-  xy: 769, 985
+  xy: 193, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Naga-1
   rotate: false
-  xy: 961, 1149
+  xy: 385, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Nightborne
   rotate: false
-  xy: 1153, 1313
+  xy: 577, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Nightborne-1
   rotate: false
-  xy: 1345, 1477
+  xy: 769, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorcerer-Nightborne-2
   rotate: false
-  xy: 1537, 1641
+  xy: 961, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorceress
   rotate: false
-  xy: 1729, 1805
+  xy: 1153, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Sorceress-High Elves
   rotate: false
-  xy: 1729, 1805
+  xy: 1153, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Guard
   rotate: false
-  xy: 1, 165
+  xy: 1345, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Guard-Trolls
   rotate: false
-  xy: 1, 165
+  xy: 1345, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Trolls
   rotate: false
-  xy: 1, 165
+  xy: 1345, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Guard-1
   rotate: false
-  xy: 193, 329
+  xy: 1537, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Guard-Trolls-1
   rotate: false
-  xy: 193, 329
+  xy: 1537, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Trolls-1
   rotate: false
-  xy: 193, 329
+  xy: 1537, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Guard-2
   rotate: false
-  xy: 385, 493
+  xy: 1729, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Guard-Trolls-2
   rotate: false
-  xy: 385, 493
+  xy: 1729, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Trolls-2
   rotate: false
-  xy: 385, 493
+  xy: 1729, 1805
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Thrower-Zandalari Trolls
   rotate: false
-  xy: 577, 657
+  xy: 1, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spear Thrower-Zandalari Trolls-2
   rotate: false
-  xy: 769, 821
+  xy: 193, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard
   rotate: false
-  xy: 961, 985
+  xy: 385, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-High Elves
   rotate: false
-  xy: 961, 985
+  xy: 385, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-High Elves
   rotate: false
-  xy: 961, 985
+  xy: 385, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-1
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-Blood Elves-1
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-High Elves-1
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Blood Elves-1
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-High Elves-1
   rotate: false
-  xy: 1153, 1149
+  xy: 577, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-2
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-Blood Elves-2
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-High Elves-2
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Blood Elves-2
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-High Elves-2
   rotate: false
-  xy: 1345, 1313
+  xy: 769, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearguard-Blood Elves
   rotate: false
-  xy: 1537, 1477
+  xy: 961, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Blood Elves
   rotate: false
-  xy: 1537, 1477
+  xy: 961, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman
   rotate: false
-  xy: 1729, 1641
+  xy: 1153, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Humans
   rotate: false
-  xy: 1729, 1641
+  xy: 1153, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-1
   rotate: false
-  xy: 1, 1
+  xy: 1345, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Humans-1
   rotate: false
-  xy: 1, 1
+  xy: 1345, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-2
   rotate: false
-  xy: 193, 165
+  xy: 1537, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Humans-2
   rotate: false
-  xy: 193, 165
+  xy: 1537, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Gnomes
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wrench Guard
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wrench Guard-Gnomes
   rotate: false
-  xy: 385, 329
+  xy: 1729, 1641
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Gnomes-1
   rotate: false
-  xy: 577, 493
+  xy: 1, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wrench Guard-1
   rotate: false
-  xy: 577, 493
+  xy: 1, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wrench Guard-Gnomes-1
   rotate: false
-  xy: 577, 493
+  xy: 1, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Gnomes-2
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wrench Guard-2
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Wrench Guard-Gnomes-2
   rotate: false
-  xy: 769, 657
+  xy: 193, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Highmountain Tauren
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-Highmountain Tauren
   rotate: false
-  xy: 961, 821
+  xy: 385, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Highmountain Tauren-1
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Tauren-1
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-1
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-Highmountain Tauren-1
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-Tauren-1
   rotate: false
-  xy: 1153, 985
+  xy: 577, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Highmountain Tauren-2
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Tauren-2
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-2
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-Highmountain Tauren-2
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-Tauren-2
   rotate: false
-  xy: 1345, 1149
+  xy: 769, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Naga
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tidewarden
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tidewarden-Naga
   rotate: false
-  xy: 1537, 1313
+  xy: 961, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Naga-1
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tidewarden-1
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tidewarden-Naga-1
   rotate: false
-  xy: 1729, 1477
+  xy: 1153, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Naga-2
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tidewarden-2
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Tidewarden-Naga-2
   rotate: false
-  xy: 193, 1
+  xy: 1345, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Pandaren
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Village Guard
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Village Guard-Pandaren
   rotate: false
-  xy: 385, 165
+  xy: 1537, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Pandaren-1
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Village Guard-1
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Village Guard-Pandaren-1
   rotate: false
-  xy: 577, 329
+  xy: 1729, 1477
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Pandaren-2
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Village Guard-2
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Village Guard-Pandaren-2
   rotate: false
-  xy: 769, 493
+  xy: 193, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Tauren
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Totem Guard-Tauren
   rotate: false
-  xy: 961, 657
+  xy: 385, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Worgen
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Town Guard
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Town Guard-Worgen
   rotate: false
-  xy: 1153, 821
+  xy: 577, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Zandalari Trolls
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Temple Guard
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Temple Guard-Zandalari Trolls
   rotate: false
-  xy: 1345, 985
+  xy: 769, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Zandalari Trolls-1
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Temple Guard-1
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Temple Guard-Zandalari Trolls-1
   rotate: false
-  xy: 1537, 1149
+  xy: 961, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spearman-Zandalari Trolls-2
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Temple Guard-2
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Temple Guard-Zandalari Trolls-2
   rotate: false
-  xy: 1729, 1313
+  xy: 1153, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellblade
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellblade-Nightborne
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Swordsman-Nightborne
   rotate: false
-  xy: 385, 1
+  xy: 1345, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellblade-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellblade-Nightborne-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Swordsman-Nightborne-1
   rotate: false
-  xy: 577, 165
+  xy: 1537, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellbreaker
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellbreaker-Blood Elves
   rotate: false
-  xy: 769, 329
+  xy: 1729, 1313
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellweaver
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spellweaver-Nightborne
   rotate: false
-  xy: 961, 493
+  xy: 385, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spider Tank
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spider Tank-Gnomes
   rotate: false
-  xy: 1153, 657
+  xy: 577, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spider Tank-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spider Tank-Gnomes-2
   rotate: false
-  xy: 1345, 821
+  xy: 769, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spirit Walker
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spirit Walker-Tauren
   rotate: false
-  xy: 1537, 985
+  xy: 961, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spiritwalker
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Spiritwalker-Highmountain Tauren
   rotate: false
-  xy: 1729, 1149
+  xy: 1153, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Armor
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Armor-Dwarves
   rotate: false
-  xy: 577, 1
+  xy: 1345, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-Humans
   rotate: false
-  xy: 769, 165
+  xy: 1537, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-1
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-High Elves-1
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-Humans-1
   rotate: false
-  xy: 961, 329
+  xy: 1729, 1149
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-2
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-High Elves-2
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-Humans-2
   rotate: false
-  xy: 1153, 493
+  xy: 577, 1
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Steam Tank-High Elves
   rotate: false
-  xy: 1345, 657
+  xy: 769, 165
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Stormlord-Dark Iron Dwarves
   rotate: false
-  xy: 1537, 821
+  xy: 961, 329
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Stormlord-Dwarves
   rotate: false
-  xy: 1729, 985
+  xy: 1153, 493
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Stormlord-Highmountain Tauren
   rotate: false
-  xy: 769, 1
+  xy: 1345, 657
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Stormlord-Kul Tirans
   rotate: false
-  xy: 961, 165
+  xy: 1537, 821
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Stormlord-Pandaren
   rotate: false
-  xy: 1153, 329
+  xy: 1729, 985
   size: 190, 162
   orig: 190, 162
   offset: 0, 0
   index: -1
 TileSets/AbsoluteUnits/Units/Stormlord-Pandaren-2
+  rotate: false
+  xy: 769, 1
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Stormwind Spy
+  rotate: false
+  xy: 961, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Stormwind Spy-Humans
+  rotate: false
+  xy: 961, 165
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Stormwind Spy-1
+  rotate: false
+  xy: 1153, 329
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Stormwind Spy-Humans-1
+  rotate: false
+  xy: 1153, 329
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Stormwind Spy-2
+  rotate: false
+  xy: 1345, 493
+  size: 190, 162
+  orig: 190, 162
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Stormwind Spy-Humans-2
   rotate: false
   xy: 1345, 493
   size: 190, 162

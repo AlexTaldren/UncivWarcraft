@@ -22,7 +22,7 @@ def R(*rows):
 
 
 ROSTER = {
-    "Humans": R(["Militia", "Footman", "Champion"], ["Spearman", "Man-at-Arms", "Royal Guard"], ["Scout", "Pathfinder", "SI:7 Agent"],
+    "Humans": R(["Militia", "Footman", "Champion"], ["Spearman", "Man-at-Arms", "Royal Guard"], ["Scout", "Pathfinder", "Stormwind Spy"],
                 ["Archer", "Crossbowman", "Rifleman"], ["Conjurer", "Mage", "Kirin Tor Magus"], ["Outrider", "Knight", "Paladin"],
                 "A", "A", "A", "A", ["Cleric", "Priest of the Light", "High Priest"]),
     "Dwarves": R(["Brawler", "Axeman", "Mountain King's Guard"], ["Shieldbearer", "Ironforge Guard", "Thane's Guard"],
