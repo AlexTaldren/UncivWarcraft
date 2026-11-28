@@ -695,6 +695,9 @@ for name, ls in RW.ship_sprites(_lu).items():
             continue
         im.save(path)
 print("race ships:", (len(RW.SHIPS) + len(RW.STEAM_SHIPS)) * len(RW.SHIP_STYLE))
+import classic_ships   # Nov 2026: the user prefers the angled wooden sailing ships for every faction
+_ships = classic_ships.apply(os.path.join(OUT, "Images.RaceUnits", RW.P_UNITS))
+print("classic ships:", len(_ships), "icons:", unit_icons.write_all(OUT, only=_ships))
 with open(os.path.join(J, "TileSets", "HexaRealm.json")) as f:
     _rv = json.load(f).get("ruleVariants", {})
 n = RW.write_tiles(os.path.join(OUT, "Images.WarcraftMap"), Atlas(os.path.join(SRC, "Tilesets.atlas")),
