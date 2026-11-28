@@ -117,7 +117,10 @@ def apply(files):
         u["uniques"] += ["Unavailable <for [%s] Civilizations> <hidden from users>" % n for n in blocked]
         nxt = {n: (RD.line(n, b)[t + 1] if t < 2 else None) for n in users}
         if t < 2:
-            u["obsoleteTech"] = tech_of[(b, t + 1)]
+            # Nov 2026: the tier II warship never goes obsolete, because tier III needs Iron and a navy must not
+            # depend on one strategic resource (user's choice)
+            if not (b == "naval" and t == 1):
+                u["obsoleteTech"] = tech_of[(b, t + 1)]
             targets = set(nxt.values())
             if len(targets) == 1 and None not in targets:
                 u["upgradesTo"] = targets.pop()

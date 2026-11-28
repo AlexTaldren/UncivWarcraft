@@ -2876,7 +2876,6 @@
         "text": "Upgrades from Cutter or Galley. Upgrades to Battleship or Kul Tiran Man-o'-War."
       }
     ],
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Battleship",
     "promotions": [
       "Wayfarer"
@@ -6403,7 +6402,6 @@
     ],
     "uniqueTo": "Night Elves",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Moonwing Warship",
     "promotions": [
       "Wayfarer"
@@ -7420,7 +7418,6 @@
     ],
     "uniqueTo": "High Elves",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Silver Covenant Warship",
     "promotions": [
       "Wayfarer"
@@ -10771,7 +10768,6 @@
         "text": "Upgrades from Raider Longboat or Troll Canoe. Upgrades to Juggernaught."
       }
     ],
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Juggernaught",
     "promotions": [
       "Wayfarer"
@@ -14020,7 +14016,6 @@
     ],
     "uniqueTo": "Zandalari Trolls",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Golden Fleet Dreadnought",
     "promotions": [
       "Wayfarer"
@@ -14708,7 +14703,6 @@
     ],
     "uniqueTo": "Blood Elves",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Sunreaver Warship",
     "promotions": [
       "Wayfarer"
@@ -17286,7 +17280,6 @@
     ],
     "uniqueTo": "Goblins",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Bilgewater Dreadnought",
     "promotions": [
       "Wayfarer"
@@ -18252,7 +18245,6 @@
     ],
     "uniqueTo": "Pandaren",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Jade Fleet Flagship",
     "promotions": [
       "Wayfarer"
@@ -19074,7 +19066,6 @@
     ],
     "uniqueTo": "Scourge",
     "replaces": "Frigate",
-    "obsoleteTech": "Navigation",
     "upgradesTo": "Scourge Dreadnought",
     "promotions": [
       "Wayfarer"
