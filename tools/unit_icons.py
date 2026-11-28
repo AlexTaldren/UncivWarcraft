@@ -43,24 +43,28 @@ def cut(layers):
         box = (0, 0, 188, 160)
     elif base.size[0] >= 94 and base.size[1] >= 80:          # older half-size sprites
         box = (0, 0, 94, 80)
+    elif base.size == (64, 56):                              # the classic race ships: 2 px per art pixel
+        box = (0, 0, 64, 56)
     else:
         return None
-    g = [None if im is None else im.crop(box).resize((47, 40), Image.NEAREST) for im in layers]
+    W, H = (32, 28) if box[2] == 64 else (47, 40)
+    g = [None if im is None else im.crop(box).resize((W, H), Image.NEAREST) for im in layers]
     flat = g[0].copy()
     for extra, k in ((g[1], 200), (g[2], 150)):
         if extra is None:
             continue
+        extra = extra.convert("RGBA")
         px = extra.load()
-        for y in range(40):
-            for x in range(47):
+        for y in range(H):
+            for x in range(W):
                 if px[x, y][3]:
                     v = px[x, y][0] * k // 255
                     flat.putpixel((x, y), (v, v, v, 255))
     src = flat.load()
-    out = Image.new("RGBA", (47, 40), (0, 0, 0, 0))
+    out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     o = out.load()
-    for y in range(40):
-        for x in range(47):
+    for y in range(H):
+        for x in range(W):
             r, gg, b, a = src[x, y]
             if a < 200 or (r, gg, b) == UA.INK:
                 continue
@@ -130,7 +134,7 @@ EMBLEMS.update(BOSSES)
 
 
 
-def write_all(root, prefer_emblem=()):
+def write_all(root, prefer_emblem=(), only=None):
     icons = os.path.join(root, "Images", "UnitIcons")
     if not os.path.isdir(icons):
         return 0
@@ -138,6 +142,8 @@ def write_all(root, prefer_emblem=()):
     n = 0
     for u in units:
         name = u["name"]
+        if only is not None and name not in only:
+            continue
         if name in SKIP:
             continue
         img = None
